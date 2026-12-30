@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ניהול הוצאות והכנסות, דמו</title>
+<meta name="claude:search" content="דמו בעברית של ניהול הוצאות והכנסות בבית, עם נתונים מומצאים. מראה כמה יצא החודש מול התכנון, עוגה לפי קטגוריה, חודשים קודמים, תכנון לכל סעיף ודברים לבדיקה. עיצוב כחול כהה עם כרטיס אשראי ומספרים גדולים. נקרא גם תקציב משפחתי, מעקב הוצאות או דשבורד תקציב.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5fb;--glow:#ffffff;--card:#ffffff;--ink:#0b0a4a;--mut:#6b6b85;--line:#dcdcee;--track:#dcdcf0;--acc:#4f7bff;--onacc:#ffffff;--redpill:#e5484d;--red:#d92d20;--fill:#0b0a4a;--ring:#0b0a4a;--panel:#0b0a4a;--p1:#1b1a6b;--p2:#0b0a4a;--pmut:#b9b8dc;--pline:#2c2b66;--edge:transparent;--s0:#cfcee4;--s1:#4f7bff;--s2:#f48647;--s3:#4ebdaa;--s4:#c2428d;--s5:#27722a;--s6:#6800b7;--t0:#0b0a4a;--t1:#0b0a4a;--t2:#0b0a4a;--t3:#0b0a4a;--t4:#ffffff;--t5:#ffffff;--t6:#ffffff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0a22;--glow:#15143c;--card:#15143c;--ink:#ecebfb;--mut:#9c9bc4;--line:#2c2b66;--track:#2c2b66;--acc:#4f7bff;--onacc:#ffffff;--redpill:#e5484d;--red:#ff8a7a;--fill:#4f7bff;--ring:#4f7bff;--panel:#15143c;--p1:#232263;--p2:#15143c;--pmut:#b0afd4;--pline:#2c2b66;--edge:#2c2b66;--s0:#3a397a;--s1:#4f7bff;--s2:#c03809;--s3:#128263;--s4:#f15ab1;--s5:#ba9649;--s6:#9b29a6;--t0:#ffffff;--t1:#0b0a4a;--t2:#ffffff;--t3:#ffffff;--t4:#0b0a4a;--t5:#0b0a4a;--t6:#ffffff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0b0a22;--glow:#15143c;--card:#15143c;--ink:#ecebfb;--mut:#9c9bc4;--line:#2c2b66;--track:#2c2b66;--acc:#4f7bff;--onacc:#ffffff;--redpill:#e5484d;--red:#ff8a7a;--fill:#4f7bff;--ring:#4f7bff;--panel:#15143c;--p1:#232263;--p2:#15143c;--pmut:#b0afd4;--pline:#2c2b66;--edge:#2c2b66;--s0:#3a397a;--s1:#4f7bff;--s2:#c03809;--s3:#128263;--s4:#f15ab1;--s5:#ba9649;--s6:#9b29a6;--t0:#ffffff;--t1:#0b0a4a;--t2:#ffffff;--t3:#ffffff;--t4:#0b0a4a;--t5:#0b0a4a;--t6:#ffffff;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0}
+.page{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Rubik,Heebo,Arial,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%}
+p,h1,h2,h3,ul{margin:0;padding:0}ul{list-style:none}
+.m{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}
+.hero{text-align:center;padding:30px 16px 64px;background:radial-gradient(closest-side at 50% 30%,var(--glow),var(--bg));max-width:560px;margin:0 auto}
+.brand b{display:block;font-weight:900;font-size:26px;line-height:1.1;letter-spacing:-.01em}
+.brand span{font-size:15px}
+h1{font-weight:800;font-size:27px;line-height:1.1;margin-top:42px}
+.big{font-weight:900;font-size:min(20vw,96px);line-height:1;letter-spacing:-.035em;margin-top:12px}
+.big small{font-size:.44em;margin-right:.1em;letter-spacing:0}
+.of{font-size:21px;font-weight:700;margin-top:30px}
+.pill{display:inline-block;color:var(--onacc);background:var(--acc);border-radius:99px;padding:9px 34px 11px;margin-top:10px;font-weight:900;font-size:46px;line-height:1;letter-spacing:-.02em;box-shadow:0 8px 18px rgba(11,10,74,.18)}
+.pill small{font-size:.55em;margin-right:.14em}
+.c3{display:flex;justify-content:center;margin-top:34px}
+.c3 li{flex:1 1 0;padding:0 3px}
+.c3 i{display:inline-block;width:64px;height:64px;border-radius:50%;background:var(--ring);margin-bottom:8px;padding:16px;vertical-align:top}
+.c3 svg{display:block}
+.c3 b{display:block;font-weight:700;font-size:15px;line-height:1.3}
+.t{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card{background:linear-gradient(150deg,var(--p1),var(--p2) 70%);color:#fff;border:1px solid var(--edge);border-radius:22px;padding:20px 20px 16px;position:relative;box-shadow:0 26px 40px rgba(11,10,74,.32);text-align:start}
+.deck{margin:58px 14px 0;transform:rotate(5deg)}
+/* The deck holds the resting angle and the entry; the card inside only tilts under a finger. pan-y leaves vertical scrolling to the page. */
+.card{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.card::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.22),transparent 55%)}
+.card .t b{font-weight:800;font-size:20px}
+.chip{display:block;flex:none;width:39px;height:30px;border-radius:6px;overflow:hidden;background:linear-gradient(135deg,#f6f6fb,#c3c3d6 50%,#9a9ab6)}.chip svg{display:block}
+.ch{display:block;width:100%;height:auto;margin:12px 0 6px}
+.card .s{color:var(--pmut);font-size:13px}
+.key{font-size:13px;margin-top:10px;color:#fff}
+.key i{display:inline-block;width:16px;height:4px;border-radius:2px;background:var(--acc);margin-inline-end:6px;vertical-align:middle}
+.key i.p{background:#b0afd4;margin-inline-start:12px}
+section{max-width:560px;margin:0 auto;padding:36px 20px 20px}
+h2{font-weight:900;font-size:31px;line-height:1.1;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:15px;margin-top:8px}
+.h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:30px;padding-bottom:6px;border-bottom:3px solid var(--ink);font-size:15px}
+h3{font-weight:800;font-size:19px}
+summary{display:block;cursor:pointer;list-style:none;padding:14px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:6px}
+.g{border-bottom:1px solid var(--line)}
+.g summary .t b{font-weight:800;font-size:18px}
+.nm::after{content:'';display:inline-block;width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline-start:10px;vertical-align:4px}.g[open] .nm::after{transform:rotate(225deg);vertical-align:0}
+.g .s{color:var(--mut);font-size:14px}.g em{font-style:normal}.ov{color:var(--red)}em.ov{font-weight:700}
+.bar{display:flex;height:12px;border-radius:9px;background:var(--track);overflow:hidden;margin:7px 0 6px}
+.bar s{display:flex;width:100%;text-decoration:none}
+.bar i{display:block;height:12px;background:var(--fill)}.bar u{display:block;height:12px;background:var(--red)}
+.tx{padding:2px 0 16px;font-size:14px}
+.tx li{display:flex;gap:10px;padding:6px 0}.tx time{flex:none;width:44px;color:var(--mut)}.tx span:not(.m){flex:1 1 0;overflow-wrap:anywhere}.tx .m{flex:none;font-weight:700}
+.ls{margin-top:14px}
+.ls li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:17px}
+.ls li>span{flex:1 1 0;overflow-wrap:anywhere}
+.ls li>b{flex:none;font-weight:900;font-size:23px;letter-spacing:-.01em}
+.ls small{display:block;color:var(--mut);font-weight:500;font-size:14px}
+.more summary{font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.dark{background:var(--panel);color:#fff;border-radius:34px;margin-top:28px;padding:36px 22px 30px}
+.dark .big{color:#fff;font-size:min(17.5vw,84px);margin-top:16px}
+.dark .ls li{border-color:var(--pline)}.dark small,.dark .sub{color:var(--pmut)}.dark .big small{color:#fff;display:inline;font-size:.44em;font-weight:900}
+.gap{display:flex;justify-content:space-between;align-items:center;background:var(--acc);color:var(--onacc);border-radius:99px;padding:10px 24px;margin-top:22px;font-weight:800;font-size:19px}
+.gap.ov{background:var(--redpill);color:#fff}
+.gap b{font-weight:900;font-size:28px}
+.wait{margin-top:22px;background:var(--card);border-radius:22px;padding:16px 18px}
+.wait b{display:block;font-weight:800;font-size:18px}.wait span{display:block;color:var(--mut);font-size:14px;margin-top:4px;overflow-wrap:anywhere}
+@media(max-width:380px){.pill{font-size:40px}.c3 b{font-size:14px}h2{font-size:28px}}
+.hot{font-variant-numeric:tabular-nums}
+/* Motion: every keyframe only says where a thing comes FROM, so with no animation the finished screen shows. */
+@media(prefers-reduced-motion:no-preference){
+.pill{animation:pop .55s .25s cubic-bezier(.3,1.5,.5,1) backwards}
+.c3 li{animation:rise .5s .45s ease-out backwards}.c3 li:nth-child(2){animation-delay:.55s}.c3 li:nth-child(3){animation-delay:.65s}
+.deck{animation:deal .8s .55s cubic-bezier(.2,.9,.3,1) backwards}
+.card{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .6s cubic-bezier(.2,1.5,.4,1)}
+.card::after{transition:opacity .4s}
+.card.held{transition:transform .12s ease-out}.card.held::after{opacity:1}
+.ac{animation:draw 1.4s 1.1s ease-in-out backwards}
+.pl{animation:fade .6s 1s backwards}.ar{animation:fade .7s 2.2s backwards}
+.dot{transform-box:fill-box;transform-origin:center;animation:dot .5s 2.35s cubic-bezier(.3,1.6,.5,1) backwards}
+.go .bar s{animation:fill .8s cubic-bezier(.2,.8,.2,1) backwards}
+.nm::after{transition:transform .25s}
+details[open]>.tx{animation:open .3s ease-out}
+summary:active{opacity:.6}
+}
+@keyframes pop{from{opacity:0;transform:scale(.8)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes deal{from{opacity:0;transform:translateY(50px) rotate(0)}}
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}}
+@keyframes dot{from{opacity:0;transform:scale(0)}}
+@keyframes fill{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes open{from{opacity:0;transform:translateY(-8px)}}
+/* Month exploration */
+[hidden]{display:none!important}
+.page{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ex{padding-bottom:12px}
+.seg{display:flex;background:var(--card);border-radius:99px;padding:5px;margin:26px 0 0;border:1px solid var(--line)}
+.seg button{flex:1 1 0;border:0;background:none;border-radius:99px;min-height:44px;font-weight:700;font-size:16px;padding:0 4px}
+.seg button[aria-pressed=true]{background:var(--fill);color:#fff}
+.qs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:99px;min-height:44px;padding:0 16px;font-weight:700;font-size:15px}
+.q[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.ft{display:flex;gap:10px;margin-top:12px}
+.ft label{flex:1 1 0;display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.ft select{flex:1 1 0;width:100%;min-height:44px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;font-size:16px;font-weight:500}
+.ex h1{margin-top:32px}.ex .big{font-size:min(18vw,86px)}
+.gapl{font-weight:800;font-size:19px;margin-top:14px}
+.strip{display:flex;align-items:stretch;gap:3px;margin-top:26px}
+.strip button{flex:1 1 0;border:0;background:none;padding:0;font-size:13px;font-weight:700;color:var(--mut)}
+.strip .col{position:relative;height:128px;margin:22px 0 6px;display:flex;flex-direction:column;justify-content:flex-end}
+.strip b{font-size:13px;line-height:20px}
+.strip i{display:block;flex:none;background:var(--track);border-radius:7px 7px 3px 3px;min-height:3px}
+.strip u{position:absolute;inset-inline:0;height:0;border-top:2px dashed var(--ink)}
+.strip .on{color:var(--ink)}.strip .on i{background:var(--fill)}
+.strip .ov b{color:var(--red)}.strip .on.ov i{background:var(--red)}
+.qs .q{flex:1 1 0;padding:0 4px;font-size:14px;white-space:nowrap}
+.cats{margin-top:12px}
+.cats button{display:block;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 0;text-align:start}
+.cats .t b{font-weight:800;font-size:18px}.cats .t b:first-child{overflow-wrap:anywhere}.cats .t b:last-child{flex:none}
+.cats .s{color:var(--mut);font-size:14px;min-height:20px}
+.cats .on{background:var(--card);border-radius:18px;padding-inline:14px;border-color:transparent;box-shadow:inset 0 0 0 2px var(--acc);margin:6px 0}
+.cats .on .bar i{background:var(--acc)}.cats .dim{opacity:.55}
+.spark{display:flex;align-items:flex-end;gap:2px;height:22px}.spark i{width:7px;background:var(--acc);border-radius:2px 2px 0 0}
+.tx.full{margin-top:10px;font-size:16px}.tx.full li{padding:11px 0;border-bottom:1px solid var(--line);align-items:center}.tx small{display:block;color:var(--mut);font-size:13px}
+.card.flat{margin:14px 0 0;transform:none;box-shadow:none}
+@media(prefers-reduced-motion:no-preference){.flat .ac{animation-duration:.9s;animation-delay:.1s}.flat .pl{animation-delay:0s}.flat .ar{animation-delay:.8s}.flat .dot{animation-delay:.9s}}
+.pie{margin:18px 0 0;text-align:center}
+.pie svg{display:inline-block;width:300px;max-width:100%;height:auto;vertical-align:top}
+.sl{cursor:pointer;-webkit-tap-highlight-color:transparent}.sl.dim{opacity:.32}.sl text{pointer-events:none;font-family:Rubik,Heebo,Arial,sans-serif;direction:ltr}
+.mid{pointer-events:none;font-family:Rubik,Heebo,Arial,sans-serif}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px;margin:14px 0 6px}
+.leg button{display:flex;align-items:center;gap:8px;min-height:44px;background:none;border:0;border-bottom:1px solid var(--line);padding:4px 2px;text-align:start;font-size:14px;line-height:1.2}
+.leg i{flex:none;width:13px;height:13px;border-radius:4px}.leg span{flex:1 1 0;overflow-wrap:anywhere}.leg b{flex:none;font-weight:800;font-size:15px}
+.leg .on span{font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.leg .dim{opacity:.55}
+.dt{display:inline-block;width:12px;height:12px;border-radius:4px;margin-inline-end:8px;vertical-align:0}
+@media(prefers-reduced-motion:no-preference){.pie.new svg{animation:spin .6s cubic-bezier(.2,.8,.2,1) backwards}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.88)}}
+.page{min-height:100vh}
+.thm{position:absolute;inset-inline-end:16px;top:20px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;padding:0;z-index:2}
+.page{position:relative}
+.calm *,.calm *::after{animation:none!important}
+.ed{display:block;width:100%;margin-top:18px}.wait .q{margin-top:12px}
+.strip button{min-width:0}
+/* Management */
+.mh{text-align:center;padding:30px 16px 0;background:radial-gradient(closest-side at 50% 60%,var(--glow),var(--bg));max-width:560px;margin:0 auto}
+.demo{max-width:330px;margin:12px auto 14px;color:var(--mut);font-size:14px;line-height:1.45}.demo b{display:inline-block;background:var(--acc);color:#fff;border-radius:99px;padding:0 10px;font-weight:800;font-size:13px;line-height:22px;margin-inline-end:4px}
+.rst{border:0;background:none;color:var(--ink);font-weight:700;font-size:15px;min-height:44px;margin:-10px 0 4px;padding:0 10px;text-decoration:underline;text-underline-offset:4px}
+#ctl{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;max-width:560px;margin:0 auto;padding:8px 12px 6px;background:var(--bg)}
+#ctl .seg{margin:0}#ctl .seg button{font-size:15px;padding:0 2px;flex:1 1 auto;white-space:nowrap}
+.cnt{display:inline-block;font-style:normal;font-size:12px;font-weight:800;line-height:18px;min-width:18px;padding:0 5px;border-radius:9px;background:var(--acc);color:#fff;margin-inline-start:4px;vertical-align:1px}
+.stp{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:4px}
+.stp button{border:0;background:none;min-width:44px;min-height:44px;padding:0;display:grid;place-items:center}.stp button:disabled{opacity:.25;cursor:default}
+.stp .lbl{display:block;font-weight:800;font-size:17px;flex:0 1 auto;padding:0 8px;line-height:1.2;text-align:center}
+.cv2{display:inline-block;width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline-start:10px;vertical-align:3px}.lbl[aria-expanded=true] .cv2{transform:rotate(225deg);vertical-align:-1px}
+.rng{padding:0 0 10px}.rng .qs{margin-top:4px}
+#mgb [data-s]{scroll-margin-top:120px}
+#mgb .ex{padding-top:18px;background:none}#mgb .ex h1{margin-top:0}#mgb .ex .big{margin-top:8px}#mgb .ex .ls{text-align:start}#mgb .ex .of{margin-top:18px}#mgb .ex>.sub{margin-inline:12px}
+#mgb section{padding-top:30px}#mgb section.dark{padding:34px 22px 30px;margin-bottom:12px}
+#mgb .ct .strip{margin-top:0}#mgb .ct>h2{margin-top:36px}#mgb .ct .q[data-clr],#mgb .ct .q[data-all]{margin-top:12px}#mgb .ct>.q[data-all]{width:100%}
+.mt{margin-top:18px}.pri{background:var(--fill);border-color:var(--fill);color:#fff}
+.two{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.two>*{flex:1 1 0}.two select{flex:2 1 150px}
+.two select,.edr select,.act input{width:100%;min-height:48px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:0 12px;font:inherit;font-size:16px}
+.rec{margin-top:16px}.rec li{padding:14px 0;border-bottom:1px solid var(--pline)}.rec li:last-child{border:0;padding-bottom:0}.rec li>b{display:block;font-weight:800;font-size:18px}.rec p{color:var(--pmut);font-size:15px;line-height:1.5;margin-top:4px}
+.rec .q{display:block;margin-top:12px;background:none;border-color:var(--pmut);color:#fff}
+.tot{display:flex;justify-content:space-between;align-items:center;gap:14px;font-weight:700;font-size:17px;margin-top:14px;padding-bottom:12px;border-bottom:3px solid var(--ink)}.tot small{display:block;color:var(--mut);font-weight:500;font-size:14px}.tot>b{font-weight:900;font-size:28px;letter-spacing:-.01em;flex:none}
+section .stp{margin:8px -10px 0}
+.tx .rw{display:block;padding:0}.tr{display:flex;gap:10px;align-items:center;width:100%;border:0;background:none;padding:11px 0;text-align:start;min-height:44px}
+.tx.full .rw.on{background:var(--card);border-radius:18px;border-color:transparent;padding:0 14px 14px;margin:6px 0;box-shadow:inset 0 0 0 2px var(--acc)}
+.tr small svg{vertical-align:-2px;margin-inline:2px;color:var(--ink)}
+.edr label{display:block;font-weight:700;font-size:15px}.edr select{margin-top:6px}.edr .ck{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:500;margin-top:6px}.ck input{width:22px;height:22px;flex:none;accent-color:var(--acc);margin:0}
+.apl{margin-top:10px}.apl>li{padding:18px 0;border-bottom:1px solid var(--line)}.apl>li>b{display:block;font-weight:800;font-size:18px;overflow-wrap:anywhere}.apl>li>small{color:var(--mut);font-size:14px}.apl p{color:var(--mut);font-size:15px;line-height:1.5;margin-top:4px;white-space:pre-line;overflow-wrap:anywhere}.apl.off>li>b,.apl.off>li>p{opacity:.65}
+.apl .bad{color:var(--red)}.apl .ok{color:var(--ink);font-weight:700}.rvs .q{margin-top:12px}#mgb .rvs{padding-top:0}
+.act{padding:0 0 10px}.act .two{margin-top:2px}.act label{display:block;font-weight:700;font-size:15px}.act input{margin:6px 0 10px;font-weight:800;font-size:20px}
+.g .sh{display:flex;justify-content:space-between;gap:12px;padding-top:14px;font-size:15px;color:var(--mut)}.sh b{color:var(--ink);font-weight:800}
+.g .bar{position:relative;overflow:visible}.g .bar s{border-radius:9px;overflow:hidden}.bar q{position:absolute;top:-3px;bottom:-3px;width:4px;margin-inline-start:-2px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--bg);quotes:none}.bar q::before,.bar q::after{content:none}
+em.ho{color:var(--ink);font-weight:700}
+.card.flat{margin-top:0!important}.s3{margin-top:14px}.cs2 .gapl{text-align:center}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;margin-top:12px;font-weight:700;font-size:17px;border-bottom:1px solid var(--line);cursor:pointer;position:relative}.sw input{position:absolute;inset-inline-end:0;width:52px;height:32px;margin:0;opacity:0}.sw i{flex:none;width:52px;height:32px;border-radius:16px;background:var(--track);position:relative}.sw i::after{content:'';position:absolute;top:3px;inset-inline-start:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(11,10,74,.3)}.sw input:checked+i{background:var(--acc)}.sw input:checked+i::after{inset-inline-start:23px}.sw input:focus-visible+i{outline:3px solid var(--acc);outline-offset:2px}
+.chs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chs .q[aria-pressed=true]{background:var(--fill);color:#fff;border-color:var(--fill);box-shadow:none}
+.ls.sm li{font-size:15px;padding:9px 0}.ls.sm li>b{font-size:17px}
+.dark .more summary{margin-top:10px}
+#tst{position:fixed;inset-inline:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px));max-width:420px;margin:0 auto;background:var(--redpill);color:#fff;border-radius:18px;padding:14px 18px;font-weight:700;text-align:center;z-index:6}
+@media(max-width:350px){#ctl .seg button{font-size:13.5px}#ctl .seg{padding:4px}}
+@media(prefers-reduced-motion:no-preference){#ctl{transition:transform .25s ease-out}.lbl .cv2,.sw i,.sw i::after{transition:.2s}.go>*{animation:rise .4s ease-out backwards}.go>:nth-child(2){animation-delay:.06s}.go>:nth-child(3){animation-delay:.12s}.edr{animation:open .25s ease-out}}
+#ctl.away{transform:translateY(calc(-100% - env(safe-area-inset-top,0px)))}
+.apl .two .q{flex:0 0 auto;padding:0 24px}
+@media(max-width:350px){.cnt{display:none}}
+#mgb .hero:not(.ex){padding:14px 16px 44px;background:none}#mgb .hero:not(.ex) h1{margin-top:0}
+#mgb [data-s]:empty{display:none}
+.g .t.s>span:first-child{flex:none}.rt{display:flex;align-items:baseline;justify-content:flex-end;text-align:end}.pc{flex:none;margin-left:10px;direction:ltr;unicode-bidi:isolate;font-weight:700}.pc.ov{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="page"><button type="button" class="thm" id="thm"></button>
+<main id="mg"><div class="mh"><div class="brand"><b>משק בית לדוגמה</b><span>ניהול הוצאות והכנסות</span></div>
+<p class="demo"><b>דמו</b> כל הנתונים מומצאים, נכון ל-22 בדצמבר 2026. אפשר לשנות הכול, ושום דבר לא נשמר.</p><button type="button" class="rst" id="rst" data-rst hidden>החזרה לנתוני הדמו</button></div>
+<div id="ctl"></div><div id="mgb"></div></main>
+<p id="tst" role="alert" hidden></p></div>
+<script>
+{
+// Invented data, written by gen_data.py. A row is [day, shop (its place in SHOPS), amount, 'e' spending or 'i' income, source].
+const TODAY='2026-12-22';
+const SHOPS=[["שכר דירה","שכר דירה"],
+["ועד הבית","ועד בית"],
+["גן הילדים","גן וצהרון"],
+["צהרון בית הספר","גן וצהרון"],
+["חוג כדורגל","חוגים"],
+["חוג שחייה","חוגים"],
+["חשבון חשמל","חשמל"],
+["גז לבישול","גז"],
+["ספק אינטרנט","אינטרנט וסלולר"],
+["סלולר משפחתי","אינטרנט וסלולר"],
+["סטרימינג סרטים","מנויים"],
+["סטרימינג סדרות","מנויים"],
+["ביטוח רכב","ביטוחים"],
+["ביטוח בריאות","ביטוחים"],
+["חשבון מים","מים"],
+["ארנונה","ארנונה"],
+["קייטנת קיץ","גן וצהרון"],
+["חוג ציור","חוגים"],
+["ירקות העונה","סופר ומכולת"],
+["מרקט הכיכר","סופר ומכולת"],
+["מאפיית הבוקר","סופר ומכולת"],
+["סופר השכונה","סופר ומכולת"],
+["מעדניית הגן","סופר ומכולת"],
+["משלוח ערב","מסעדות ובתי קפה"],
+["סושי הבית","מסעדות ובתי קפה"],
+["מסעדת הגינה","מסעדות ובתי קפה"],
+["קפה הפינה","מסעדות ובתי קפה"],
+["פיצה משפחתית","מסעדות ובתי קפה"],
+["מוזיאון הילדים","פנאי ותרבות"],
+["פארק המשחקים","פנאי ותרבות"],
+["קולנוע העיר","פנאי ותרבות"],
+["ספרים וסיפורים","פנאי ותרבות"],
+["תחנת הדלק","דלק"],
+["רב-קו משפחתי","חניה ותחבורה"],
+["שטיפת רכב","חניה ותחבורה"],
+["חניון המרכז","חניה ותחבורה"],
+["ביקור מרפאה","בריאות"],
+["טיפת בריאות","בריאות"],
+["בית המרקחת","בריאות"],
+["מספרת השדרה","טיפוח"],
+["סבונים ועוד","טיפוח"],
+["נעלי ילדים","ביגוד"],
+["בגדי המשפחה","ביגוד"],
+["חומרי תיקון","לבית"],
+["כלי בית ומטבח","לבית"],
+["גן ומרפסת","לבית"],
+["צעצועי השמחה","מתנות ואירועים"],
+["מתנה לאירוע","מתנות ואירועים"],
+["פרחי השכונה","מתנות ואירועים"],
+["מקרר חדש","רכישות גדולות"],
+["טיסות לחופשה","חופשה"],
+["מלון על הים","חופשה"],
+["מיטת נוער","רכישות גדולות"],
+["תיקון מכונת כביסה","תיקונים"],
+["סטודיו תנועה","פנאי ותרבות",1],
+["מחסן הפינה","סופר ומכולת",1],
+["משכורת א׳","משכורת א׳"],
+["משכורת ב׳","משכורת ב׳"],
+["קצבת ילדים","קצבאות"],
+["שיעורים פרטיים","הכנסה נוספת"],
+["החזר מס","החזרים ומענקים"],
+["מכירת עגלת תינוק","הכנסה נוספת",1]];
+const MONTHS={
+'2026-01':[[1,12,384.5,"e",0],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,18,177.17,"e",1],[3,0,5850,"e",0],[3,19,182.36,"e",1],[4,18,273.64,"e",1],[4,33,65.36,"e",1],[5,1,240,"e",0],[5,23,82.83,"e",1],[5,32,175.64,"e",1],[6,13,246.2,"e",0],[6,28,87.17,"e",1],[6,32,173.36,"e",1],[7,3,860,"e",0],[7,20,383.83,"e",1],[7,41,108.17,"e",1],[8,8,109.5,"e",1],[8,32,170.83,"e",1],[9,5,218,"e",1],[10,4,230,"e",1],[10,43,145.83,"e",1],[11,10,54.6,"e",1],[12,7,73.2,"e",1],[13,34,31.17,"e",1],[13,36,98.83,"e",1],[13,59,640,"i",0],[14,9,88.6,"e",1],[15,33,40.17,"e",1],[16,11,44.3,"e",1],[16,18,191.36,"e",1],[16,39,110.17,"e",1],[17,24,135.19,"e",1],[18,6,641.3,"e",0],[18,19,218.17,"e",1],[19,19,329.64,"e",1],[19,25,66.64,"e",1],[20,21,416.36,"e",1],[20,29,152.83,"e",1],[20,35,32.66,"e",1],[20,58,344,"i",0],[22,21,315.17,"e",1],[22,26,138.64,"e",1],[23,21,266.36,"e",1],[25,27,71.36,"e",1],[25,43,164.83,"e",1],[25,46,101.83,"e",1],[28,26,115.17,"e",1],[28,37,81.17,"e",1],[29,41,171.64,"e",1],[29,46,48.83,"e",1],[30,21,424.64,"e",1]],
+'2026-02':[[1,12,384.5,"e",0],[1,29,139.83,"e",1],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,19,291.17,"e",1],[2,23,124.36,"e",1],[2,36,64.17,"e",1],[3,0,5850,"e",0],[3,18,384.17,"e",1],[4,25,114.17,"e",1],[4,37,121.64,"e",1],[5,1,240,"e",0],[5,26,97.36,"e",1],[5,30,59.17,"e",1],[6,13,246.2,"e",0],[7,3,860,"e",0],[8,8,109.5,"e",1],[9,5,218,"e",1],[10,4,230,"e",1],[10,22,345.64,"e",1],[10,39,41.64,"e",1],[11,10,54.6,"e",1],[11,46,220.36,"e",1],[12,7,71.6,"e",1],[12,26,89.17,"e",1],[12,44,420.83,"e",1],[13,59,820,"i",0],[14,9,88.6,"e",1],[15,15,888.5,"e",0],[15,19,229.64,"e",1],[15,32,183.36,"e",1],[15,34,36.17,"e",1],[16,11,44.3,"e",1],[16,21,412.64,"e",1],[19,18,184.83,"e",1],[20,14,208.4,"e",0],[20,30,110.36,"e",1],[20,35,35.83,"e",1],[20,58,344,"i",0],[21,19,263.83,"e",1],[21,27,113.17,"e",1],[21,32,296.17,"e",1],[21,37,74.36,"e",1],[22,21,353.17,"e",1],[23,20,193.17,"e",1],[23,42,190.83,"e",1],[25,34,40.83,"e",1],[27,21,282.64,"e",1],[27,34,28.36,"e",1],[27,39,53.36,"e",1]],
+'2026-03':[[1,12,384.5,"e",0],[1,19,187.64,"e",1],[1,43,130.83,"e",1],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,27,67.83,"e",1],[2,32,240.83,"e",1],[3,0,5850,"e",0],[3,26,82.64,"e",1],[3,28,71.64,"e",1],[3,33,48.83,"e",1],[5,1,240,"e",0],[5,20,396.83,"e",1],[5,35,70.17,"e",1],[6,13,246.2,"e",0],[6,20,208.64,"e",1],[7,3,860,"e",0],[8,8,109.5,"e",1],[8,41,267.64,"e",1],[9,5,218,"e",1],[9,19,243.83,"e",1],[9,47,103.36,"e",1],[10,4,230,"e",1],[10,21,285.36,"e",1],[10,26,51.17,"e",1],[11,10,54.6,"e",1],[11,46,115.64,"e",1],[12,7,77.8,"e",1],[13,24,121.64,"e",1],[13,59,480,"i",0],[14,9,88.6,"e",1],[14,20,426.36,"e",1],[14,48,121.83,"e",1],[16,11,44.3,"e",1],[16,20,194.17,"e",1],[16,27,118.36,"e",1],[16,45,129.36,"e",1],[18,6,528.7,"e",0],[18,22,302.36,"e",1],[19,22,332.36,"e",1],[20,58,344,"i",0],[21,35,70.17,"e",1],[21,38,55.83,"e",1],[22,27,53.36,"e",1],[23,39,52.17,"e",1],[24,41,149.83,"e",1],[26,40,107.83,"e",1],[27,21,430.36,"e",1],[28,26,88.36,"e",1],[29,32,319.64,"e",1],[30,31,108.17,"e",1],[30,38,36.64,"e",1],[30,42,102.17,"e",1],[31,18,411.36,"e",1],[31,26,106.83,"e",1],[31,37,48.64,"e",1]],
+'2026-04':[[1,12,384.5,"e",0],[1,56,18960,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[3,0,5850,"e",0],[3,19,319.17,"e",1],[3,27,55.83,"e",1],[4,19,318.64,"e",1],[5,1,240,"e",0],[5,18,346.17,"e",1],[6,13,246.2,"e",0],[6,35,41.17,"e",1],[6,49,3890,"e",1],[7,3,860,"e",0],[7,26,73.17,"e",1],[8,8,109.5,"e",1],[9,5,218,"e",1],[9,26,108.36,"e",1],[10,4,230,"e",1],[10,21,320.17,"e",1],[10,29,140.83,"e",1],[11,10,54.6,"e",1],[11,41,145.36,"e",1],[12,7,68.4,"e",1],[12,32,212.36,"e",1],[13,26,110.64,"e",1],[14,9,88.6,"e",1],[14,42,163.36,"e",1],[14,43,260.83,"e",1],[15,15,888.5,"e",0],[15,20,251.36,"e",1],[15,27,109.17,"e",1],[15,41,151.17,"e",1],[16,11,44.3,"e",1],[16,21,511.83,"e",1],[17,24,75.83,"e",1],[17,32,397.17,"e",1],[17,48,223.64,"e",1],[20,14,193.6,"e",0],[20,44,279.83,"e",1],[20,58,344,"i",0],[21,39,40.17,"e",1],[22,31,279.17,"e",1],[22,35,34.36,"e",1],[24,33,38.36,"e",1],[24,36,70.36,"e",1],[25,21,333.36,"e",1],[26,33,17.83,"e",1],[27,20,225.64,"e",1],[27,26,95.17,"e",1],[28,19,385.64,"e",1],[28,46,256.64,"e",1],[29,21,222.64,"e",1],[29,40,89.83,"e",1],[30,20,374.83,"e",1],[30,27,90.64,"e",1],[30,35,18.64,"e",1],[30,38,139.36,"e",1]],
+'2026-05':[[1,12,384.5,"e",0],[1,19,424.36,"e",1],[1,37,110.83,"e",1],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,32,102.64,"e",1],[2,35,69.83,"e",1],[2,47,109.64,"e",1],[3,0,5850,"e",0],[4,28,112.17,"e",1],[5,1,240,"e",0],[5,24,159.17,"e",1],[5,32,166.36,"e",1],[6,13,246.2,"e",0],[7,3,860,"e",0],[7,32,186.17,"e",1],[7,34,40.36,"e",1],[8,8,109.5,"e",1],[9,5,218,"e",1],[9,21,278.64,"e",1],[9,41,209.36,"e",1],[10,4,230,"e",1],[11,10,54.6,"e",1],[11,32,83.64,"e",1],[11,35,65.64,"e",1],[12,7,68.4,"e",1],[12,20,387.36,"e",1],[12,26,100.83,"e",1],[12,33,34.36,"e",1],[13,24,183.83,"e",1],[13,47,71.36,"e",1],[13,59,960,"i",0],[14,9,88.6,"e",1],[14,26,132.83,"e",1],[14,38,99.83,"e",1],[16,11,44.3,"e",1],[16,19,212.36,"e",1],[17,18,451.36,"e",1],[18,6,386.2,"e",0],[19,45,181.83,"e",1],[20,58,344,"i",0],[24,19,348.83,"e",1],[24,24,75.66,"e",1],[26,48,78.17,"e",1],[27,19,471.36,"e",1],[27,44,89.17,"e",1],[28,37,180.17,"e",1],[29,29,76.66,"e",1],[29,39,90.83,"e",1],[29,43,108.17,"e",1],[30,21,296.36,"e",1],[31,31,72.83,"e",1]],
+'2026-06':[[1,12,384.5,"e",0],[1,38,58.36,"e",1],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,26,100.83,"e",1],[3,0,5850,"e",0],[3,21,219.17,"e",1],[3,45,147.17,"e",1],[4,27,49.83,"e",1],[4,36,41.36,"e",1],[5,1,240,"e",0],[6,13,246.2,"e",0],[6,21,338.17,"e",1],[7,3,860,"e",0],[8,8,109.5,"e",1],[9,5,218,"e",1],[9,27,106.17,"e",1],[10,4,230,"e",1],[10,23,91.64,"e",1],[11,10,54.6,"e",1],[12,7,68.4,"e",1],[13,21,295.83,"e",1],[13,33,30.17,"e",1],[13,59,720,"i",0],[14,9,88.6,"e",1],[15,15,888.5,"e",0],[15,20,342.36,"e",1],[15,28,161.83,"e",1],[16,11,44.3,"e",1],[16,32,186.19,"e",1],[18,31,116.36,"e",1],[18,32,178.36,"e",1],[18,33,32.66,"e",1],[18,39,98.83,"e",1],[20,14,236.9,"e",0],[20,38,49.17,"e",1],[20,40,76.36,"e",1],[20,46,167.17,"e",1],[20,58,344,"i",0],[21,24,104.83,"e",1],[21,34,45.83,"e",1],[21,41,152.83,"e",1],[21,45,72.36,"e",1],[22,27,61.64,"e",1],[22,47,142.36,"e",1],[23,18,504.83,"e",1],[24,22,383.36,"e",1],[24,33,27.17,"e",1],[25,47,100.83,"e",1],[26,21,187.83,"e",1],[26,32,225.17,"e",1],[27,24,67.17,"e",1],[28,20,480.64,"e",1],[28,35,44.64,"e",1],[29,20,297.17,"e",1],[29,42,177.36,"e",1],[30,31,72.64,"e",1]],
+'2026-07':[[1,12,384.5,"e",0],[1,56,13640,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,38,55.17,"e",1],[3,0,5850,"e",0],[3,30,168.83,"e",1],[4,16,1460,"e",1],[5,1,240,"e",0],[5,21,323.36,"e",1],[6,13,246.2,"e",0],[6,32,378.36,"e",1],[6,40,60.83,"e",1],[7,43,58.83,"e",1],[8,8,109.5,"e",1],[9,27,109.83,"e",1],[9,42,131.17,"e",1],[10,23,104.83,"e",1],[11,10,54.6,"e",1],[11,27,90.36,"e",1],[12,7,73.2,"e",1],[12,20,243.17,"e",1],[13,44,61.64,"e",1],[14,9,88.6,"e",1],[14,20,295.64,"e",1],[14,27,111.64,"e",1],[15,21,185.36,"e",1],[15,31,69.17,"e",1],[15,40,79.64,"e",1],[15,47,61.17,"e",1],[16,11,44.3,"e",1],[16,25,113.83,"e",1],[17,18,155.64,"e",1],[18,6,617.9,"e",0],[18,21,405.36,"e",1],[18,42,138.17,"e",1],[19,20,321.64,"e",1],[19,33,30.17,"e",1],[19,60,2460,"i",0],[20,58,344,"i",0],[21,32,341.17,"e",1],[21,35,22.64,"e",1],[21,46,47.36,"e",1],[22,21,289.64,"e",1],[22,46,81.17,"e",1],[24,21,395.83,"e",1],[24,23,84.17,"e",1],[24,37,64.17,"e",1],[25,21,265.36,"e",1],[25,26,97.36,"e",1],[26,28,113.83,"e",1],[28,26,47.36,"e",1],[28,35,27.64,"e",1],[29,43,69.36,"e",1],[30,21,379.17,"e",1],[30,30,158.17,"e",1],[31,35,40.64,"e",1]],
+'2026-08':[[1,12,384.5,"e",0],[1,30,95.64,"e",1],[1,32,283.17,"e",1],[1,56,13980,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[3,0,5850,"e",0],[3,24,87.83,"e",1],[4,16,1270,"e",1],[4,18,309.17,"e",1],[4,38,38.17,"e",1],[4,50,4260,"e",1],[5,1,240,"e",0],[5,19,180.83,"e",1],[6,13,246.2,"e",0],[6,27,144.83,"e",1],[7,21,165.17,"e",1],[7,38,76.83,"e",1],[7,44,140.64,"e",1],[8,8,109.5,"e",1],[8,27,186.36,"e",1],[8,35,36.64,"e",1],[8,37,55.17,"e",1],[9,22,325.17,"e",1],[10,47,64.17,"e",1],[11,10,54.6,"e",1],[11,26,151.36,"e",1],[11,51,3180,"e",1],[12,7,68.4,"e",1],[13,21,286.83,"e",1],[14,9,88.6,"e",1],[14,18,273.64,"e",1],[14,32,225.64,"e",1],[15,15,896.5,"e",0],[15,21,349.36,"e",1],[16,11,44.3,"e",1],[16,35,50.17,"e",1],[16,42,208.17,"e",1],[17,21,377.64,"e",1],[17,41,232.83,"e",1],[17,43,161.36,"e",1],[18,22,164.83,"e",1],[18,23,138.36,"e",1],[18,48,51.64,"e",1],[20,14,251.2,"e",0],[20,30,88.64,"e",1],[20,35,42.36,"e",1],[20,58,344,"i",0],[21,39,85.83,"e",1],[23,19,198.83,"e",1],[23,41,168.36,"e",1],[23,45,147.83,"e",1],[24,28,160.64,"e",1],[25,30,124.64,"e",1],[26,48,114.36,"e",1],[28,32,180.64,"e",1],[29,21,160.36,"e",1],[30,23,122.17,"e",1]],
+'2026-09':[[1,12,384.5,"e",0],[1,21,550.36,"e",1],[1,25,148.36,"e",1],[1,48,370.64,"e",1],[1,56,13980,"i",0],[1,57,9870,"i",0],[2,2,1980,"e",0],[2,25,88.17,"e",1],[2,45,153.36,"e",1],[3,0,5850,"e",0],[3,18,442.36,"e",1],[4,38,128.64,"e",1],[5,1,240,"e",0],[5,26,95.64,"e",1],[5,28,101.64,"e",1],[5,32,122.17,"e",1],[5,33,80.36,"e",1],[5,37,111.83,"e",1],[6,13,246.2,"e",0],[6,32,189.17,"e",1],[7,3,860,"e",0],[7,34,62.83,"e",1],[8,8,109.5,"e",1],[9,17,190,"e",1],[10,4,230,"e",1],[10,26,149.36,"e",1],[11,10,54.6,"e",1],[11,19,342.36,"e",1],[12,7,71.6,"e",1],[12,20,301.83,"e",1],[13,59,560,"i",0],[14,9,88.6,"e",1],[14,23,120.83,"e",1],[15,20,259.83,"e",1],[15,32,126.83,"e",1],[16,11,44.3,"e",1],[16,30,82.83,"e",1],[16,45,118.36,"e",1],[17,42,212.36,"e",1],[18,6,497.6,"e",0],[18,19,379.64,"e",1],[18,44,88.83,"e",1],[19,35,77.64,"e",1],[20,58,344,"i",0],[23,20,480.83,"e",1],[23,25,129.83,"e",1],[24,21,243.36,"e",1],[24,39,150.36,"e",1],[25,32,91.64,"e",1],[25,41,167.83,"e",1],[27,25,105.83,"e",1],[28,27,142.83,"e",1],[30,21,530.64,"e",1],[30,31,106.83,"e",1]],
+'2026-10':[[1,12,384.5,"e",0],[1,20,534.64,"e",1],[1,56,13980,"i",0],[1,57,10120,"i",0],[2,2,1980,"e",0],[2,27,161.83,"e",1],[3,0,5850,"e",0],[3,21,235.83,"e",1],[5,1,240,"e",0],[5,33,34.83,"e",1],[6,13,246.2,"e",0],[6,30,102.64,"e",1],[6,39,120.64,"e",1],[7,3,860,"e",0],[8,8,109.5,"e",1],[8,26,146.17,"e",1],[8,30,90.17,"e",1],[9,17,190,"e",1],[9,21,291.36,"e",1],[9,36,151.64,"e",1],[10,4,230,"e",1],[10,32,242.36,"e",1],[11,10,54.6,"e",1],[12,7,68.4,"e",1],[12,32,317.36,"e",1],[12,38,158.17,"e",1],[13,52,1740,"e",1],[13,59,880,"i",0],[14,9,118.6,"e",1],[14,19,213.83,"e",1],[14,29,68.36,"e",1],[14,41,87.17,"e",1],[15,15,896.5,"e",0],[15,45,154.17,"e",1],[16,11,44.3,"e",1],[19,27,312.19,"e",1],[19,43,155.36,"e",1],[19,48,101.17,"e",1],[20,14,227.3,"e",0],[20,58,344,"i",0],[21,21,468.64,"e",1],[21,23,138.17,"e",1],[21,34,80.17,"e",1],[21,41,117.17,"e",1],[23,45,160.64,"e",1],[23,48,125.17,"e",1],[25,18,292.17,"e",1],[25,31,68.83,"e",1],[28,21,244.64,"e",1],[28,33,74.17,"e",1],[29,19,345.17,"e",1],[30,20,513.36,"e",1],[30,26,282.36,"e",1],[30,42,134.83,"e",1],[30,46,52.83,"e",1]],
+'2026-11':[[1,12,384.5,"e",0],[1,35,44.85,"e",1],[1,36,103.83,"e",1],[1,56,13980,"i",0],[1,57,10120,"i",0],[2,2,1980,"e",0],[3,0,5850,"e",0],[3,28,123.17,"e",1],[4,22,531.36,"e",1],[4,39,87.17,"e",1],[5,1,240,"e",0],[5,32,199.36,"e",1],[6,13,246.2,"e",0],[6,35,95.83,"e",1],[7,3,860,"e",0],[7,18,299.64,"e",1],[8,8,109.5,"e",1],[8,20,250.83,"e",1],[8,25,155.17,"e",1],[9,17,190,"e",1],[10,4,230,"e",1],[11,10,54.6,"e",1],[11,27,263.17,"e",1],[12,7,68.4,"e",1],[12,43,151.17,"e",1],[13,59,1040,"i",0],[14,9,118.6,"e",1],[14,18,390.36,"e",1],[14,37,93.64,"e",1],[15,20,288.64,"e",1],[16,11,44.3,"e",1],[16,19,243.64,"e",1],[16,48,160.36,"e",1],[17,21,261.17,"e",1],[17,42,420.83,"e",1],[18,6,432.8,"e",0],[18,21,222.64,"e",1],[20,30,116.64,"e",1],[20,58,344,"i",0],[21,19,275.17,"e",1],[21,27,277.64,"e",1],[21,43,158.36,"e",1],[22,40,47.36,"e",1],[24,21,314.17,"e",1],[24,54,138,"e",1],[26,38,82.17,"e",1],[27,26,231.83,"e",1],[27,32,310.64,"e",1],[29,22,312.17,"e",1],[29,23,191.64,"e",1],[29,35,100.36,"e",1]],
+'2026-12':[[1,12,384.5,"e",0],[1,21,337.83,"e",1],[1,27,97.64,"e",1],[1,38,70.17,"e",1],[1,46,133.36,"e",1],[1,56,13980,"i",0],[1,57,10120,"i",0],[2,2,1980,"e",0],[3,0,5850,"e",0],[3,25,118.36,"e",1],[4,46,240.17,"e",1],[5,1,240,"e",0],[5,19,317.64,"e",1],[6,13,246.2,"e",0],[7,3,860,"e",0],[7,27,225.83,"e",1],[7,32,83.36,"e",1],[8,8,109.5,"e",1],[8,21,217.36,"e",1],[9,17,190,"e",1],[9,21,243.64,"e",1],[10,4,230,"e",1],[10,27,188.17,"e",1],[10,40,104.64,"e",1],[11,10,54.6,"e",1],[11,19,222.17,"e",1],[12,7,77.8,"e",1],[12,18,452.83,"e",1],[13,27,101.64,"e",1],[13,59,720,"i",0],[14,9,118.6,"e",1],[14,35,31.36,"e",1],[14,36,42.64,"e",1],[15,15,896.5,"e",0],[15,21,286.36,"e",1],[15,28,123.36,"e",1],[15,54,138,"e",1],[16,11,44.3,"e",1],[16,32,198.36,"e",1],[16,42,169.17,"e",1],[16,61,445,"i",0],[17,27,124.83,"e",1],[17,33,30.36,"e",1],[17,38,77.36,"e",1],[17,53,465,"e",1],[18,18,254.36,"e",1],[20,14,214.7,"e",0],[20,30,148.36,"e",1],[20,32,127.83,"e",1],[20,35,60.83,"e",1],[20,58,344,"i",0],[21,19,227.64,"e",1],[21,33,28.38,"e",1],[21,42,120.36,"e",1],[21,55,87.4,"e",1],[22,25,154.64,"e",1],[22,31,117.83,"e",1],[22,43,350.17,"e",1],[22,46,155.83,"e",1],[22,21,164.8,"e",1],[22,26,46.5,"e",1]],
+};
+// The plan. "plans" holds the amount from the month it starts in.
+const PLAN={
+'סופר ומכולת':{cats:['סופר ומכולת'],plans:{'2026-01':3100,'2026-09':3300}},
+'אוכל בחוץ ופנאי':{cats:['מסעדות ובתי קפה','פנאי ותרבות'],plans:{'2026-01':1050,'2026-09':1250}},
+'רכב ונסיעות':{cats:['דלק','חניה ותחבורה'],plans:{'2026-01':820}},
+'בריאות וטיפוח':{cats:['בריאות','טיפוח'],plans:{'2026-01':400}},
+'בגדים ולבית':{cats:['ביגוד','לבית'],plans:{'2026-01':780}},
+'מתנות ואירועים':{cats:['מתנות ואירועים'],plans:{'2026-01':350}},
+'בלתי צפוי':{cats:[],plans:{'2026-01':500}},
+'דיור':{fixed:true,cats:['שכר דירה','ועד בית'],plans:{'2026-01':6090}},
+'גן וחוגים':{fixed:true,cats:['גן וצהרון','חוגים'],plans:{'2026-01':3300}},
+'חשבונות הבית':{fixed:true,cats:['חשמל','מים','ארנונה','גז'],plans:{'2026-01':900}},
+'תקשורת ומנויים':{fixed:true,cats:['אינטרנט וסלולר','מנויים'],plans:{'2026-01':310,'2026-10':340}},
+'ביטוחים':{fixed:true,cats:['ביטוחים'],plans:{'2026-01':640}},
+};
+const ONEOFF={e:['חופשה','רכישות גדולות','תיקונים'],i:['החזרים ומענקים']};
+// Payments the family planned ahead.
+const PLANNED=[{n:'טיפול שנתי לרכב',a:890,month:'2027-01'},{n:'שולחן כתיבה',monthly:240,payments:4,from:'2027-01',to:'2027-04'}];
+const REVIEW=[
+{id:'stream',title:'שני שירותי סטרימינג',created:'2026-12-04',status:'open',q:'סטרימינג',body:'שני מנויים דומים יורדים בכל חודש.\nלבדוק: האם משתמשים בשניהם, או שאפשר לבטל אחד.'},
+{id:'mobile',title:'חשבון הסלולר עלה',created:'2026-11-16',status:'open',q:'סלולר',body:'החיוב עלה באוקטובר מ-₪88.60 ל-₪118.60 בחודש.\nלבדוק: האם הסתיים מבצע, ומה מציעות חברות אחרות.'},
+{id:'swim',title:'חוג השחייה הסתיים',created:'2026-07-08',status:'done',q:'שחייה',body:'החוג נגמר ביוני.\nלבדוק: שלא ירד חיוב גם ביולי.'}];
+// ---------- shared helpers and the spending chart ----------
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const n=v=>Math.round(Math.abs(v)).toLocaleString('en-US');
+const m=(v,s='')=>`<span class="m">${s}₪${n(v)}</span>`;
+const big=v=>`<span class="m"><small>₪</small>${n(v)}</span>`;
+const S=(a,f)=>a.reduce((x,y)=>x+f(y),0);
+// One rule for every headline figure: over plan = red (.ov), within plan = the normal ink.
+const R=(v,p)=>Math.round(v)>Math.round(p)?' ov':'';
+const planFor=(v,k)=>{const P=v.plans||{},ks=Object.keys(P).filter(x=>x<=k).sort();return ks.length?+P[ks[ks.length-1]]:+v.plan||0};
+const two=d=>String(d).padStart(2,'0');
+// A row of T: k 'e' spending or 'i' income, mi month, x: 0 regular, 1 one-off that counts in the plan, 2 left out.
+const planTx=(T,a,b)=>T.filter(t=>t.k==='e'&&t.x<2&&t.mi>=a&&t.mi<=b);
+function groups(BG,MK,T,a,b){const E=planTx(T,a,b),used=new Set();
+ const G=Object.entries(BG).map(([g,v])=>{const cs=v.cats||[];cs.forEach(c=>used.add(c));let p=0;for(let i=a;i<=b;i++)p+=planFor(v,MK[i]);return{g,p,cs:[...cs],fx:!!v.fixed}});
+ const u=G.find(r=>r.g==='בלתי צפוי'),rest=[...new Set(E.map(t=>t.cat))].filter(c=>!used.has(c));if(u)u.cs.push(...rest);
+ G.forEach(r=>{const s=new Set(r.cs);r.tx=E.filter(t=>s.has(t.cat));r.a=S(r.tx,t=>t.amt);r.d=r.a-r.p});return G}
+function chartSvg(plan,act,td,label,on){const W=300,H=104,dim=plan.length,mx=Math.max(...plan,...act.filter(v=>v!=null),1)*1.04,X=d=>W-6-(d-1)/(dim-1)*(W-12),Y=v=>H-2-v/mx*(H-8),
+ line=a=>a.map((v,i)=>v==null?null:`${X(i+1).toFixed(1)},${Y(v).toFixed(1)}`).filter(Boolean).join(' ');
+ return `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
+<polygon class="ar" points="${X(1)},${H} ${line(act)} ${X(td)},${H}" fill="var(--acc)" fill-opacity=".22"/>
+<polyline class="pl" points="${line(plan)}" fill="none" stroke="#b0afd4" stroke-width="1.600" stroke-dasharray="4 4"/>
+<polyline class="ac" pathLength="1" points="${line(act)}" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="dot" cx="${X(td)}" cy="${Y(act[td-1])}" r="5" fill="var(--acc)" stroke="#ffffff" stroke-width="2"/></svg>`}
+const overT=(k,t)=>k===0?'אין חריגות בתקופה':k===1?`סעיף אחד מתוך ${t} חרג`:`${k} סעיפים מתוך ${t} חרגו`;
+const ICON={up:'<path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/>',cal:'<rect x="4" y="5.5" width="16" height="15" rx="3"/><path d="M4 10.5h16M8.5 3v4M15.5 3v4"/><path d="M9 15.2l2.2 2.1 4-4"/>',wal:'<path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v3.5"/><rect x="4" y="8.5" width="16.5" height="11" rx="2.5"/><path d="M20.5 12.5h-4a1.7 1.7 0 0 0 0 3.4h4"/>'};
+const circ=(i,a,b,k='')=>`<li><i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[i]}</svg></i><b class="${k}">${a}</b><b>${b}</b></li>`;
+const CHIP='<span class="chip" aria-hidden="true"><svg width="39" height="30" viewBox="0 0 54 41" focusable="false"><g fill="none" stroke="#3b3a63" stroke-width="1.6" stroke-linejoin="round"><rect x="19" y="10.5" width="16" height="20" rx="5"/><path d="M0 14H19M0 27H19M35 14h19M35 27h19M27 0v10.5M27 30.5v10.5M0 20.5H12M42 20.5h12"/></g></svg></span>';
+const dm=s=>s.slice(8,10)+'/'+s.slice(5,7);
+
+// ---------- the rules ---------- (everything on the screen is computed here from the rows in data.js; edits live in memory only)
+const HM=['ינואר','פברואר','מרץ','אפריל','מאי','יוני','יולי','אוגוסט','ספטמבר','אוקטובר','נובמבר','דצמבר'];
+const MK=Object.keys(MONTHS).sort(),MN=MK.map(k=>HM[+k.slice(5)-1]),NOW=MK.indexOf(TODAY.slice(0,7)),last=MK.length-1;
+const cl=x=>JSON.parse(JSON.stringify(x)),fmt=v=>'₪'+Math.round(v).toLocaleString('en-US');
+let MM,TXC,BG,ONE,RV,INC,AE,AI,D,OO,T=[],RW=[],UP=[],PACE=1,BPM='all',EDO=false,LDK=null,LDD=[],RANK=null;
+let tab='o',from=NOW,to=NOW,sel=new Set(),shown=15,changed=false;
+const RAW=MK.flatMap((k,mi)=>MONTHS[k].map((r,j)=>({id:k+'-'+j,mi,day:r[0],m:SHOPS[r[1]][0],amt:r[2],k:r[3],src:r[4]?'אשראי':'בנק',p:r[4]&&mi===NOW&&r[0]>=+TODAY.slice(8)-1?1:0})));
+function reset(){MM={};SHOPS.forEach(([n,c,w])=>MM[n]={c,ok:!w});TXC={};BG=cl(PLAN);ONE={e:new Set(ONEOFF.e),i:new Set(ONEOFF.i)};RV=cl(REVIEW);INC=false;changed=false;build()}
+const inP=a=>a.filter(t=>t.mi>=from&&t.mi<=to),sum=a=>a.reduce((x,t)=>x+t.amt,0);
+function build(){AE=[];AI=[];
+ RAW.forEach(r=>{const o={...r,d:r.m,cat:TXC[r.id]||MM[r.m].c};
+  // A salary that arrives by the 10th is counted in the month it was earned.
+  if(o.k==='i'&&/^משכורת/.test(o.cat)&&o.day<=10){o.mi--;o.sal=1;if(o.mi<0)return}(o.k==='i'?AI:AE).push(o)});split()}
+function split(){const one=(k,o)=>ONE[k].has(o.cat);OO={e:AE.filter(o=>one('e',o)),i:AI.filter(o=>one('i',o))};D={e:INC?AE:AE.filter(o=>!one('e',o)),i:INC?AI:AI.filter(o=>!one('i',o))};
+ T=[...AE,...AI].map(t=>({...t,x:INC||!one(t.k,t)?0:t.k==='e'?1:2}));sel.clear();RANK=null;
+ LDD=[...new Set(AE.map(iso))].sort().reverse();if(!LDD.includes(LDK))LDK=LDD[0];compute()}
+const iso=t=>MK[t.mi]+'-'+two(t.day);
+const bpE=()=>INC?D.e:[...D.e,...OO.e];
+// Plan against spending for the open period. Spending that no line covers goes to "בלתי צפוי".
+function compute(){const E=inP(bpE()),nm=to-from+1,used=new Set(),un={};PACE=to===NOW?+TODAY.slice(8)/dim(to):1;
+ RW=Object.entries(BG).map(([g,v])=>{v.cats.forEach(c=>used.add(c));const a=S(E.filter(t=>v.cats.includes(t.cat)),t=>t.amt);let p=0;for(let i=from;i<=to;i++)p+=planFor(v,MK[i]);return{g,pl:planFor(v,MK[to]),a,p,d:a-p,avg:a/nm,cs:[...v.cats],fx:!!v.fixed}});
+ E.forEach(t=>{if(!used.has(t.cat))un[t.cat]=(un[t.cat]||0)+t.amt});UP=Object.entries(un);
+ const u=RW.find(r=>r.g==='בלתי צפוי');u.a+=S(UP,x=>x[1]);u.d=u.a-u.p;u.avg=u.a/nm;u.cs.push(...UP.map(x=>x[0]));RW.sort((x,y)=>x.fx-y.fx)}
+function planCurve(rows,m,dm){const pl=Array(dm).fill(0),dy=t=>Math.max(1,Math.min(dm,t.day));
+ rows.forEach(r=>{const cs=new Set(r.cs),pv=r.fx&&m>0?bpE().filter(t=>t.mi===m-1&&cs.has(t.cat)):[],pt=sum(pv);
+  if(pt>0){const pd=Array(dm+1).fill(0);pv.forEach(t=>pd[dy(t)]+=t.amt);let c=0;for(let d=1;d<=dm;d++){c+=pd[d];pl[d-1]+=r.p*c/pt}}else for(let d=1;d<=dm;d++)pl[d-1]+=r.p*d/dm});return pl}
+// The planned income is learned from the four months before: the salary of an ordinary month.
+const iplCats=()=>[...new Set(D.i.filter(t=>/^משכורת/.test(t.cat)).map(t=>t.cat))].sort((a,b)=>a.localeCompare(b,'he'));
+const iplBy=(c,i)=>sum(D.i.filter(t=>t.cat===c&&t.mi===i));
+function iplBase(c,i){const v=[];for(let k=i-1;k>=0&&v.length<4;k--){const s=iplBy(c,k);if(s>0)v.push(s)}if(!v.length)return iplBy(c,i);const mn=Math.min(...v),w=v.filter(x=>x<=mn*1.05).sort((a,b)=>a-b),h=w.length>>1;return Math.round((w.length%2?w[h]:(w[h-1]+w[h])/2)/10)*10}
+// Shops that wait for approval, on the spending or the income side.
+const hasK=k=>({e:RAW.filter(t=>t.m===k&&t.k==='e').length,i:RAW.filter(t=>t.m===k&&t.k==='i').length});
+const waiting=k=>Object.keys(MM).filter(x=>!MM[x].ok&&hasK(x)[k]);
+const fd=v=>'₪'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function dt(k){const a=RAW.filter(t=>t.m===k),e=a[0].k==='e';return `${a.length===1?'עסקה אחת':a.length+' עסקאות'}, ${e?'הוצאות':'הכנסות'} ${fd(sum(a))}<br>`+a.map(t=>`${two(t.day)}/${MK[t.mi].slice(5)} <span class="${e?'bad':'ok'}">${e?'הוצאה':'הכנסה'} ${fd(t.amt)}</span> · ${t.src}`).join('<br>')}
+const catOpts=t=>[...new Set([t.cat,...(t.k==='i'?AI:AE).map(o=>o.cat),...SHOPS.filter(s=>RAW.some(r=>r.k===t.k&&r.m===s[0])).map(s=>s[1]),...(t.k==='i'?[]:Object.values(BG).flatMap(g=>g.cats))])].sort((a,b)=>a.localeCompare(b,'he'));
+
+// ---------- recommendations ---------- [title, text]
+function trends(){const an=to===NOW?to-1:to,r0=Math.max(0,an-2),b0=Math.max(0,r0-6),rn=an-r0+1,bn=r0-b0;if(an<2||bn<2)return[];
+ const A=D.e.filter(t=>t.mi>=r0&&t.mi<=an),B=D.e.filter(t=>t.mi>=b0&&t.mi<r0),ag=(L,q,f)=>{const o={};L.forEach(t=>{const k=f(t);o[k]=(o[k]||0)+t.amt/q});return o},rc=ag(A,rn,t=>t.cat),bc=ag(B,bn,t=>t.cat);
+ return Object.keys(rc).filter(c=>bc[c]>0).map(c=>({c,r:rc[c],b:bc[c],d:rc[c]-bc[c]})).filter(x=>x.d>=Math.max(150,x.b*.2)).sort((a,b)=>b.d-a.d).slice(0,2).map(x=>{
+  const rm=ag(A.filter(t=>t.cat===x.c),rn,t=>t.d),bm=ag(B.filter(t=>t.cat===x.c),bn,t=>t.d),q=Object.keys(rm).map(k=>({k,d:rm[k]-(bm[k]||0)})).sort((a,b)=>b.d-a.d)[0];
+  return[`עלייה ב"${esc(x.c)}"`,`ממוצע של ${fmt(x.r)} בחודש ב־${rn} החודשים האחרונים (${MN[r0]} עד ${MN[an]}), לעומת ${fmt(x.b)} בחודשים שלפני כן: עלייה של ${fmt(x.d)} בחודש (${Math.round(x.d/x.b*100)}%).${q&&q.d>=x.d*.4?` הגורם הבולט: ${esc(q.k)} (${fmt(q.d)} יותר בחודש).`:''}${to===NOW?` ${MN[to]} עוד לא הסתיים ולכן לא נספר.`:''} <button type="button" class="q" data-trend="${esc(x.c)}">הצג בהוצאות</button>`]})}
+function recsNow(){const L=[],I=inP(D.i),E=inP(D.e),by=A=>{const o={};A.forEach(t=>o[t.mi]=(o[t.mi]||0)+t.amt);return o},all=Array.from({length:to-from+1},(_,j)=>from+j),ms=all.filter(i=>i!==NOW),nm=all.length,pe=sum(E),pi=sum(I),mE=by(E),mI=by(I),at=(o,i)=>o[i]||0;
+ if(tab==='o'){
+  if(ms.length){const e=S(ms,i=>at(mE,i)),i=S(ms,x=>at(mI,x)),net=i-e;L.push(net>=0?['מאזן התקופה',`נשארו ${fmt(net)} (${Math.round(net/(i||1)*100)}% מההכנסות). כדאי להחליט מראש לאן הסכום הזה הולך.`]:['מאזן התקופה',`ההוצאות עלו על ההכנסות ב־${fmt(-net)}. כדאי לבדוק איפה אפשר לקצץ.`])}
+  else{const w=S(iplCats(),c=>iplBase(c,to))+pi,out=Math.max(S(RW,r=>r.p),S(RW,r=>r.a)),net=w-out;L.push(['מאזן צפוי',`משכורות ${MN[to]} עוד לא נכנסו. אם ייכנסו כרגיל, ההכנסות יהיו ${fmt(w)}${pi?`, כולל ${fmt(pi)} שכבר נכנסו,`:''} ו${net>=0?`יישארו ${fmt(net)}`:`יחסרו ${fmt(-net)}`} מול ${out>S(RW,r=>r.p)?'ההוצאות עד היום':'התכנון'}.`])}
+  L.push(...trends());
+  if(ms.length>1){const df=ms.filter(i=>at(mE,i)>at(mI,i)),h=ms.slice().sort((x,y)=>at(mE,y)-at(mE,x))[0];L.push(['חודשים בגירעון',df.length?`ב־${df.length} מתוך ${ms.length} חודשים ההוצאות עלו על ההכנסות: ${df.map(i=>MN[i]).join(', ')}.`:`בכל ${ms.length} החודשים שהסתיימו ההכנסות כיסו את ההוצאות.`],['החודש הכבד ביותר',`${MN[h]} היה חודש ההוצאות הגבוה ביותר: ${fmt(at(mE,h))}, לעומת ממוצע של ${fmt(S(ms,i=>at(mE,i))/ms.length)}.`])}
+  else if(ms.length)L.push(['יחס הוצאות להכנסות',`ההוצאות הן ${Math.round(at(mE,ms[0])/(at(mI,ms[0])||1)*100)}% מההכנסות ב${MN[ms[0]]}.`]);
+  else{const w=RW.slice().sort((x,y)=>y.d-x.d)[0];if(w.d>=1)L.push(['החריגה הגדולה',`"${esc(w.g)}" עבר את התכנון ב־${fmt(w.d)}: ${fmt(w.a)} מתוך ${fmt(w.p)}.`])}}
+ else if(tab==='e'){L.push(...trends());const o={};E.forEach(t=>o[t.cat]=(o[t.cat]||0)+t.amt);const top=Object.entries(o).sort((x,y)=>y[1]-x[1])[0];if(top)L.push(['הקטגוריה הגדולה',`"${esc(top[0])}" היא ההוצאה הגדולה ביותר: ${fmt(top[1])}, ${Math.round(top[1]/(pe||1)*100)}% מכלל ההוצאות.`]);
+  const f=sum(E.filter(t=>['מסעדות ובתי קפה','פנאי ותרבות','ביגוד','לבית','טיפוח'].includes(t.cat)));if(f)L.push(['איפה יש גמישות',`מסעדות, פנאי, ביגוד, קניות לבית וטיפוח עומדים על ${fmt(f/nm)}${nm>1?' בחודש בממוצע':''} (${Math.round(f/(pe||1)*100)}% מההוצאות). אלה ההוצאות שהכי קל לשנות, בניגוד לדיור ולחינוך.`]);
+  if(L.length<3&&E.length){const x=E.slice().sort((a,b)=>b.amt-a.amt)[0];L.push(['העסקה הגדולה',`${esc(x.d)}: ${fmt(x.amt)} ב־${two(x.day)}/${MK[x.mi].slice(5)}/${yr(x.mi)}.`])}}
+ else if(tab==='i'){const o={};I.forEach(t=>o[t.cat]=(o[t.cat]||0)+t.amt);const top=Object.entries(o).sort((x,y)=>y[1]-x[1])[0];if(!ms.length)L.push(['צפוי להיכנס',`משכורות ${MN[to]} צפויות להסתכם ב־${fmt(S(iplCats(),c=>iplBase(c,to)))}, לפי החודשים הקודמים.`]);else if(top)L.push(['מקור ההכנסה העיקרי',`"${esc(top[0])}" היא ההכנסה הגדולה ביותר: ${fmt(top[1])}, ${Math.round(top[1]/(pi||1)*100)}% מכלל ההכנסות.`]);
+  if(ms.length>1){const h=ms.slice().sort((x,y)=>at(mI,y)-at(mI,x)),lo=h[h.length-1],z=ms[ms.length-1],pv=S(ms.slice(0,-1),i=>at(mI,i))/(ms.length-1),v=at(mI,z);L.push(['שינוי בהכנסות',`ההכנסות ב${MN[z]} היו ${fmt(v)}, ${v>=pv?'גבוהות':'נמוכות'} ב־${fmt(Math.abs(v-pv))} מהממוצע בחודשים הקודמים בתקופה (${fmt(pv)}).`],['טווח ההכנסות',`ההכנסה הגבוהה ביותר הייתה ב${MN[h[0]]} (${fmt(at(mI,h[0]))}) והנמוכה ביותר ב${MN[lo]} (${fmt(at(mI,lo))}). חודשים חריגים כדאי לא לכלול בתכנון.`])}}
+ return L.slice(0,4)}
+
+// Expected charges for the next 60 days: what came back in each of the last three months, bi-monthly bills and planned payments.
+function forecast(){const ci=NOW,cm=MK[ci],idx=k=>+k.slice(0,4)*12+(+k.slice(5,7))-1,kOf=v=>Math.floor(v/12)+'-'+two(v%12+1),nm=kOf(idx(cm)+1),n2=kOf(idx(cm)+2),e0=new Date(TODAY+'T12:00:00Z');e0.setUTCDate(e0.getUTCDate()+60);const end=e0.toISOString().slice(0,10);
+ const FX=new Set(Object.values(BG).filter(g=>g.fixed).flatMap(g=>g.cats)),dimK=k=>new Date(+k.slice(0,4),+k.slice(5,7),0).getDate(),isoK=(k,d)=>k+'-'+two(Math.min(d,dimK(k))),med=a=>{const x=a.slice().sort((p,q)=>p-q);return x.length?x[Math.floor((x.length-1)/2)]:0},by={},ev=[];
+ AE.forEach(t=>(by[t.m]=by[t.m]||[]).push(t));
+ Object.values(by).forEach(a=>{const mon={};a.forEach(t=>{const k=MK[t.mi];(mon[k]=mon[k]||[]).push(t)});
+  const p=[1,2,3].map(i=>MK[ci-i]),p4=MK[ci-4],has=k=>!!mon[k],L=a[a.length-1],tot=k=>S(mon[k],t=>t.amt),amt=ks=>med(ks.map(tot)),day=ks=>med(ks.map(k=>Math.min(...mon[k].map(t=>t.day)))),one=ks=>ks.every(k=>mon[k].length===1),flat=ks=>{const v=ks.map(tot);return Math.max(...v)<=Math.min(...v)*1.2},t=L.d;
+  if(p.every(has)&&(FX.has(L.cat)||(one(p)&&flat(p)))){const A=amt(p),Dy=day(p);if(A<20)return;if(!has(cm)&&isoK(cm,Dy)>=TODAY)ev.push({d:isoK(cm,Dy),t,a:A,s:'קבוע חודשי',reg:1});ev.push({d:isoK(nm,Dy),t,a:A,s:'קבוע חודשי',reg:1});if(isoK(n2,Dy)<=end)ev.push({d:isoK(n2,Dy),t,a:A,s:'קבוע חודשי',reg:1})}
+  else{let ks=null,d;if(has(cm)&&has(p[1])&&!has(p[0])&&!has(p[2])&&one([cm,p[1]])&&flat([cm,p[1]])){ks=[cm,p[1]];d=isoK(n2,day(ks))}
+   else if(has(p[0])&&!has(p[1])&&has(p[2])&&!has(p4||'x')&&one([p[0],p[2]])&&flat([p[0],p[2]])){ks=[p[0],p[2]];d=isoK(nm,day(ks))}
+   if(ks&&amt(ks)>=20)ev.push({d,t,a:amt(ks),s:'חשבון דו-חודשי, לפי החיוב הקודם',reg:amt(ks)<300})}});
+ PLANNED.forEach(i=>[cm,nm,n2].forEach(k=>{if(i.monthly?i.from<=k&&k<=i.to:i.month===k)ev.push({d:k,t:i.n,a:i.monthly||i.a,s:i.monthly?`מתוכנן, ${i.payments} תשלומים`:'מתוכנן',pln:1})}));
+ ev.sort((p,q)=>p.d<q.d?-1:p.d>q.d?1:q.a-p.a);const mn=k=>HM[+k.slice(5)-1];
+ return[[cm,'עד סוף '+mn(cm)],[nm,'ב'+mn(nm)],[n2,`בתחילת ${mn(n2)}, עד ${dm(end)}`]].map(([k,l])=>({k,l,L:ev.filter(e=>e.d.slice(0,7)===k&&e.d<=end)})).filter(g=>g.k!==n2||g.L.length)}
+// ---------- motion ---------- (the finished figures are already on the page; if this fails, they stay)
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function countUp(){const box=document.getElementById('spent'),num=box&&box.querySelector('.m span');if(still||!num||document.hidden)return;
+ const end=+box.dataset.v,plan=+box.dataset.plan,last=num.textContent,over=box.classList.contains('ov'),from=Math.max(Math.round(end*.7),10**(String(end).length-1));if(end<100)return;
+ let done=false,t0;const show=v=>{num.textContent=v.toLocaleString('en-US');box.classList.toggle('ov',plan>0&&v>plan)},finish=()=>{if(done)return;done=true;num.textContent=last;box.classList.toggle('ov',over)};
+ const step=t=>{if(done)return;t0=t0??t;const k=Math.min(1,(t-t0)/1300);if(k===1)return finish();show(Math.round(from+(end-from)*(1-(1-k)**3)));requestAnimationFrame(step)};
+ show(from);requestAnimationFrame(step);setTimeout(finish,2200);document.addEventListener('visibilitychange',finish,{once:true})}
+// The card tilts toward the point being pressed, follows a dragging finger, and settles when let go.
+let hold=null;
+function tilt(){const deck=document.getElementById('deck'),card=document.getElementById('card');hold=null;if(still||!deck||!('PointerEvent'in window))return;
+ const MAX=12,set=(k,v)=>card.style.setProperty(k,v),lim=v=>Math.max(-1,Math.min(1,v));let id=null,since=0,timer=0;
+ const aim=e=>{const r=deck.getBoundingClientRect(),x=lim((e.clientX-r.left)/r.width*2-1),y=lim((e.clientY-r.top)/r.height*2-1);set('--rx',(-y*MAX).toFixed(2)+'deg');set('--ry',(x*MAX).toFixed(2)+'deg');set('--sc','.97');set('--gx',(x*50+50).toFixed(0)+'%');set('--gy',(y*50+50).toFixed(0)+'%')};
+ const rest=()=>{card.classList.remove('held');for(const k of['--rx','--ry','--sc'])card.style.removeProperty(k)};
+ card.addEventListener('pointerdown',e=>{if(id!==null||e.button>0)return;id=e.pointerId;since=e.timeStamp;clearTimeout(timer);card.classList.add('held');aim(e)});
+ card.addEventListener('contextmenu',e=>e.preventDefault());card.addEventListener('dragstart',e=>e.preventDefault());
+ hold={move:e=>{if(e.pointerId===id)aim(e)},end:e=>{if(e.pointerId!==id)return;id=null;timer=setTimeout(rest,e.type==='pointerup'?Math.max(0,180-(e.timeStamp-since)):0)}}}
+addEventListener('pointermove',e=>hold&&hold.move(e),{passive:true});addEventListener('pointerup',e=>hold&&hold.end(e));addEventListener('pointercancel',e=>hold&&hold.end(e));
+// ---------- charts and categories ----------
+// Every total is computed here from the rows (T). A state c is {tab,from,to,sel,all}.
+const name=i=>HM[+MK[i].slice(5)-1],yr=i=>MK[i].slice(0,4),dim=i=>new Date(+yr(i),+MK[i].slice(5),0).getDate();
+const nextM=i=>HM[(+MK[i].slice(5))%12];
+const range=(a,b)=>a===b?`${name(a)} ${yr(a)}`:`${name(a)}${yr(a)===yr(b)?'':' '+yr(a)} עד ${name(b)} ${yr(b)}`;
+const signed=v=>m(v,Math.round(v)<0?'−':'');
+const rows=(k,a,b)=>T.filter(t=>t.k===k&&!t.x&&t.mi>=a&&t.mi<=b),sumA=a=>S(a,t=>t.amt),pick=(a,sel)=>sel.size?a.filter(t=>sel.has(t.cat)):a;
+
+// The strip shows a year of months; the chosen period is filled in. A tap picks that month alone.
+function strip({tab,from,to,sel}){
+ const w0=Math.max(0,Math.min(last-11,from)),V=MK.slice(w0,w0+12).map((_,j)=>{const i=w0+j;if(tab==='p'){const G=groups(BG,MK,T,i,i);return{v:S(G,r=>r.a),p:S(G,r=>r.p)}}return{v:sumA(pick(rows(tab,i,i),sel))}});
+ const mx=Math.max(...V.map(x=>Math.max(x.v,x.p||0)),1),small=mx<10000,lab=v=>v<50?'0':small?(v/1000).toFixed(1):String(Math.round(v/1000));
+ return `<div class="strip" role="group" aria-label="סכום בכל חודש">${V.map((x,j)=>{const i=w0+j;return `<button type="button" data-mi="${i}" class="${i>=from&&i<=to?'on':''}${tab==='p'?R(x.v,x.p):''}" aria-pressed="${i>=from&&i<=to}" aria-label="${name(i)} ${yr(i)}, ₪${n(x.v)}${tab==='p'?` מתוך תכנון של ₪${n(x.p)}`:''}"><span class="col"><b>${lab(x.v)}</b><i style="height:${(x.v/mx*100).toFixed(1)}%"></i>${tab==='p'?`<u style="bottom:${(x.p/mx*100).toFixed(1)}%"></u>`:''}</span><span>${name(i).slice(0,3)}</span></button>`}).join('')}</div><p class="sub">באלפי שקלים${tab==='p'?'. הקו הוא התכנון של אותו חודש':sel.size?', לפי הסינון':''}. לחיצה על חודש בוחרת אותו.</p>`}
+
+// One home colour per category, by its place in the whole year, so a colour stays with its category from month to month.
+const SLOTS=6;
+function pieHtml(L,tot,{tab,from,to,sel}){
+ if(L.filter(x=>x.v>0).length<2)return{html:'',slot:{}};
+ RANK=RANK||{};if(!RANK[tab]){const a={};T.filter(t=>t.k===tab&&!t.x).forEach(t=>a[t.cat]=(a[t.cat]||0)+t.amt);RANK[tab]=Object.keys(a).sort((x,y)=>a[y]-a[x])}
+ const P=L.filter(x=>x.v>0).sort((x,y)=>y.v-x.v),top=P.slice(0,SLOTS),rest=P.slice(SLOTS),slot={},used=new Set(),K=c=>RANK[tab].indexOf(c);
+ top.slice().sort((x,y)=>K(x.c)-K(y.c)).forEach(x=>{let q=K(x.c)%SLOTS;if(K(x.c)>=SLOTS||used.has(q))q=[...Array(SLOTS).keys()].find(i=>!used.has(i)&&!top.some(y=>K(y.c)===i))??[...Array(SLOTS).keys()].find(i=>!used.has(i));used.add(q);slot[x.c]=q+1});
+ const A=top.map(x=>({n:x.c,cs:[x.c],v:x.v,q:slot[x.c]})),rs=rest.filter(x=>sel.has(x.c)),ru=rest.filter(x=>!sel.has(x.c)),nameR=rest.length===1?rest[0].c:`שאר ה${tab==='e'?'קטגוריות':'מקורות'} (${rest.length})`;
+ // Categories picked inside "the rest" light up their own part of it.
+ if(rs.length)A.push({n:nameR,cs:rs.map(x=>x.c),v:S(rs,x=>x.v),q:0,r:1});if(ru.length)A.push({n:nameR,cs:ru.map(x=>x.c),v:S(ru,x=>x.v),q:0,r:1});
+ const C=130,O=116,I=72,pt=(a,d)=>`${(C+d*Math.sin(a)).toFixed(2)},${(C-d*Math.cos(a)).toFixed(2)}`;let a0=0;
+ const arcs=A.map(x=>{const f=x.v/tot,a1=a0+Math.min(f,.9999)*2*Math.PI,mid=(a0+a1)/2,big=a1-a0>Math.PI?1:0,on=x.cs.some(c=>sel.has(c)),d=on?7:0,
+   h=`<g class="sl${on?' on':sel.size?' dim':''}" data-sl="${esc(x.r?'*':x.cs[0])}" data-v="${x.v.toFixed(2)}" transform="translate(${(d*Math.sin(mid)).toFixed(2)} ${(-d*Math.cos(mid)).toFixed(2)})"><path d="M${pt(a0,O)}A${O},${O} 0 ${big} 1 ${pt(a1,O)}L${pt(a1,I)}A${I},${I} 0 ${big} 0 ${pt(a0,I)}Z" fill="var(--s${x.q})" stroke="var(--bg)" stroke-width="2.5" stroke-linejoin="round"/>${f>=.055?`<text x="${pt(mid,94).split(',')[0]}" y="${(+pt(mid,94).split(',')[1]+5).toFixed(2)}" text-anchor="middle" font-size="${f>=.08?16:13}" font-weight="800" fill="var(--t${x.q})">${Math.round(f*100)}%</text>`:''}</g>`;a0=a1;return h}).join('');
+ const pv=sel.size?S(L.filter(x=>sel.has(x.c)),x=>x.v):tot,leg=[...top.map(x=>({n:x.c,k:x.c,v:x.v,q:slot[x.c],on:sel.has(x.c)})),...(rest.length?[{n:nameR,k:'*',v:S(rest,x=>x.v),q:0,on:rs.length>0}]:[])];
+ return{slot,html:`<div class="pie"><svg viewBox="0 0 260 260" role="img" aria-label="${esc(`פילוח ${tab==='e'?'ההוצאות':'ההכנסות'}, ${range(from,to)}: `+leg.map(x=>`${x.n} ${share(x.v,tot)}`).join(', '))}">${arcs}<text class="mid" direction="ltr" x="130" y="133" text-anchor="middle" font-size="27" font-weight="900" fill="var(--ink)"><tspan font-size="17">₪</tspan>${n(pv)}</text><text class="mid" direction="rtl" x="130" y="154" text-anchor="middle" font-size="14" font-weight="500" fill="var(--mut)">${sel.size?`${share(pv,tot)} ${tab==='e'?'מההוצאות':'מההכנסות'}`:tab==='e'?'הוצאות':'הכנסות'}</text></svg></div>
+<div class="leg">${leg.map(x=>`<button type="button" data-sl="${esc(x.k)}" aria-pressed="${x.on}" class="${x.on?'on':sel.size?'dim':''}"><i style="background:var(--s${x.q})"></i><span>${esc(x.n)}</span><b>${share(x.v,tot)}</b></button>`).join('')}</div>`,rest:rest.map(x=>x.c)}}
+const share=(v,t)=>{const p=Math.round(v/t*100);return p||!v?p+'%':'פחות מ-1%'};
+
+function cats(c){
+ const{tab,from,to,sel,all}=c,A=rows(tab,from,to),tot=sumA(A)||1,by={};A.forEach(t=>{(by[t.cat]=by[t.cat]||Array(to-from+1).fill(0))[t.mi-from]+=t.amt});sel.forEach(c=>by[c]=by[c]||Array(to-from+1).fill(0));
+ const L=Object.entries(by).map(([c,a])=>({c,a,v:S(a,x=>x)})).sort((x,y)=>sel.has(y.c)-sel.has(x.c)||y.v-x.v),mx=Math.max(...L.map(x=>x.v),1),few=Math.max(8,sel.size+3),G=pieHtml(L,tot,c);c.rest=G.rest||[];
+ return `<h2>${tab==='e'?'לפי קטגוריה':'לפי מקור'}</h2><p class="sub">לחיצה מסננת את הסכום, החודשים והתנועות. אפשר לבחור כמה.</p>${G.html}${sel.size?'<button type="button" class="q" data-clr>נקה סינון</button>':''}<div class="cats">${(all||L.length<=few+2?L:L.slice(0,few)).map(x=>{const h=Math.max(...x.a,1);
+  return `<button type="button" data-cat="${esc(x.c)}" aria-pressed="${sel.has(x.c)}" class="${sel.has(x.c)?'on':sel.size?'dim':''}"><span class="t"><b>${G.html?`<i class="dt" style="background:var(--s${G.slot[x.c]||0})"></i>`:''}${esc(x.c)}</b><b>${m(x.v)}</b></span><span class="bar"><s><i style="width:${(x.v/mx*100).toFixed(1)}%"></i></s></span><span class="t s"><span>${share(x.v,tot)} ${tab==='e'?'מההוצאות':'מההכנסות'}</span>${x.a.length>1?`<span class="spark" aria-hidden="true">${x.a.map(v=>`<i style="height:${Math.max(v/h*100,4).toFixed(0)}%"></i>`).join('')}</span>`:''}</span></button>`}).join('')||'<p class="sub">אין תנועות בתקופה הזאת.</p>'}</div>${L.length>few+2?`<button type="button" class="q" data-all aria-expanded="${all}">${all?'הצג פחות':`הצג את כל ${L.length} ${tab==='e'?'הקטגוריות':'המקורות'}`}</button>`:''}`}
+
+// Tapping a slice or a legend line: one category, or every small one inside "the rest".
+const tapSlice=(c,k)=>{const L=k==='*'?c.rest:[k],on=L.every(x=>c.sel.has(x))||(k==='*'&&L.some(x=>c.sel.has(x)));L.forEach(x=>on?c.sel.delete(x):c.sel.add(x))};
+// ---------- the screen ----------
+const byId=i=>document.getElementById(i),mg=byId('mg'),body2=byId('mgb');
+const TABS=[['o','סקירה'],['e','הוצאות'],['i','הכנסות'],['b','תכנון'],['r','לבדיקה']];
+let ed=null,edT={},plE=null,PS={},rng=false,allO=false,cAll=false,CX={rest:[]},drawnM='';
+const PEN='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4.5L16.5 4a2 2 0 0 1 3 0l.5.5a2 2 0 0 1 0 3L8.5 19z"/></svg>';
+const chev=d=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d>0?'M15 5l-7 7 7 7':'M9 5l7 7-7 7'}"/></svg>`;
+const mon2=t=>{const v=+MK[t.mi].slice(5)+(t.sal?1:0);return two(v>12?1:v)};
+// One transaction. With an id its category can be changed: the row opens a small form, and nothing is saved before "שמור".
+function row(t,o={}){const nm=esc(t.d),sm=`${esc(t.cat)}${t.id?' '+PEN:''}${t.src?' · '+esc(t.src):''}${t.p?' · ממתין לחיוב':''}`,in_=`${o.nodate?'':`<time>${two(t.day)}/${mon2(t)}</time>`}<span>${nm}<small>${sm}</small></span>${m(t.amt,o.sg||'')}`;
+ if(!t.id)return`<li>${in_}</li>`;edT[t.id]=t;const on=ed&&ed.id===t.id;
+ return `<li class="rw${on?' on':''}"><button type="button" class="tr" data-red="${esc(t.id)}" aria-expanded="${!!on}">${in_}</button>${on?`<div class="edr"><label>קטגוריה<select data-ecat>${catOpts(t).map(x=>`<option${x===ed.cat?' selected':''}>${esc(x)}</option>`).join('')}</select></label>${t.m?`<label class="ck"><input type="checkbox" data-eall${ed.all?' checked':''}><span>לכל העסקאות של בית העסק, גם בעתיד</span></label>`:''}<div class="two"><button type="button" class="q pri" data-esave>שמור</button><button type="button" class="q" data-ecancel>ביטול</button></div></div>`:''}</li>`}
+const secT=(h,sub='')=>`<h2>${h}</h2>${sub?`<p class="sub">${sub}</p>`:''}`;
+const stepper=(k,label,prev,next,lp,ln,ex='')=>`<div class="stp"><button type="button" ${k}="-1" aria-label="${lp}"${prev?'':' disabled'}>${chev(-1)}</button>${label}<button type="button" ${k}="1" aria-label="${ln}"${next?'':' disabled'}>${chev(1)}</button>${ex}</div>`;
+
+const quick=()=>({q1:[NOW,NOW],q2:[NOW-1,NOW-1],qY:[MK.findIndex(k=>k.slice(0,4)===yr(NOW)),NOW]});
+function ctlHtml(){const open=RV.filter(x=>x.status!=='done').length,t=tab==='q'?'r':tab,nm=to-from+1,Q=quick(),op=v=>MK.map((_,i)=>`<option value="${i}"${i===v?' selected':''}>${name(i)} ${yr(i)}</option>`).join('');
+ return `<div class="seg" role="group" aria-label="מה לנהל">${TABS.map(([k,l])=>`<button type="button" data-mt="${k}" aria-pressed="${t===k}">${l}${k==='r'&&open?`<i class="cnt">${open}</i>`:''}</button>`).join('')}</div>`
+ +(t==='r'?'':stepper('data-st',`<button type="button" class="lbl" data-rng aria-expanded="${rng}">${range(from,to)}<i class="cv2"></i></button>`,from-nm>=0,to+nm<=last,nm>1?'התקופה הקודמת':'החודש הקודם',nm>1?'התקופה הבאה':'החודש הבא')
+ +(rng?`<div class="rng"><div class="qs">${[['q1','חודש נוכחי'],['q2','חודש קודם'],['qY','שנה נוכחית']].map(([i,l])=>`<button type="button" class="q" data-qq="${i}" aria-pressed="${Q[i][0]===from&&Q[i][1]===to}">${l}</button>`).join('')}</div><div class="ft"><label>מ־<select data-from>${op(from)}</select></label><label>עד<select data-to>${op(to)}</select></label></div></div>`:''))}
+
+function recs(){const L=recsNow();return L.length?`<section class="dark"><h2>המלצות</h2><ul class="rec">${L.map(x=>`<li><b>${x[0]}</b><p>${x[1]}</p></li>`).join('')}</ul></section>`:''}
+
+// One budget line: its bar, and inside it the plan controls and the transactions.
+function gRow(r,i,{cur},E){const canEd=cur&&from===to,d=Math.round(r.d),pr=r.p?r.a/r.p:0,pct=Math.round(pr*100),sc=Math.max(r.a,r.p)||1,w=v=>(v/sc*100).toFixed(1),pace=canEd&&!r.fx&&r.p,hot=pace&&d<=0&&pr>PACE+.1,
+    st=d>0?`<em class="ov">${m(d)} מעל</em>`:d===0?'<em>בדיוק לפי התכנון</em>':hot?`<em class="ho">נשארו ${m(d)}, מהר מהקצב</em>`:cur&&r.fx?`<em>${r.a>=r.p*.9?`ירד, ${m(d)} פחות`:`עוד ירדו ${m(d)}`}</em>`:`<em>נשארו ${m(d)}</em>`,s=new Set(r.cs),L=E.filter(t=>s.has(t.cat)),by={};L.forEach(t=>(by[t.cat]=by[t.cat]||[]).push(t));const cl=Object.entries(by).map(([c,a])=>({c,a:a.sort((x,y)=>y.mi-x.mi||y.day-x.day),v:S(a,t=>t.amt)})).sort((x,y)=>y.v-x.v),tt=S(L,t=>t.amt)||1,me=plE&&plE.g===r.g;
+   return `<details class="g" data-g="${esc(r.g)}"${me?' open':''}><summary><span class="t"><b class="nm">${esc(r.g)}</b><b>${m(r.a)}</b></span><span class="bar"><s><i style="width:${w(Math.min(r.a,r.p))}%"></i>${d>0?`<u style="width:${w(r.a-r.p)}%"></u>`:''}</s>${pace&&d<0?`<q style="inset-inline-start:${w(PACE*r.p)}%"></q>`:''}</span><span class="t s"><span>${r.p?`תכנון ${m(r.p)}`:'בלי תכנון'}</span><span class="rt">${r.p?`<span class="pc${d>0?' ov':''}" aria-label="${pct}% מהתכנון">${pct}%</span>`:''}${st}</span></span></summary>
+<div class="act">${i<0?'':me&&canEd?`<label>תכנון חדש לחודש<input type="number" inputmode="numeric" min="0" step="50" data-pv value="${esc(plE.v)}"></label><div class="two"><button type="button" class="q pri" data-psave="${i}">שמור</button><button type="button" class="q" data-pcancel>ביטול</button></div>`:`<div class="two">${canEd?`<button type="button" class="q" data-pedit="${i}">שינוי התכנון</button>`:''}<button type="button" class="q" data-pfx="${esc(r.g)}">${r.fx?'להעביר למשתנות':'להעביר לקבועות'}</button></div>`}${to>from?`<p class="sub">ממוצע לחודש ${m(r.avg)}, תכנון לחודש ${m(r.pl)}</p>`:''}</div>
+${cl.map(x=>`${cl.length>1?`<p class="sh"><b>${esc(x.c)}</b><span>${m(x.v)}, ${Math.round(x.v/tt*100)}%</span></p>`:''}<ul class="tx full">${x.a.map(t=>row(t)).join('')}</ul>`).join('')||'<p class="sub">אין הוצאות בתקופה.</p>'}</details>`}
+
+const S_={
+ // overview
+ hero(){if(!RW.length)return`<header class="hero"><h1>תכנון מול ביצוע</h1><p class="sub">עדיין לא הוגדר תכנון.</p></header>`;const{A,TP,cur,V,ov}=planNow(),va=S(V,r=>r.a),vp=S(V,r=>r.p),one=from===to,nw=cur&&one,D=dim(to),td=nw?Math.min(D,+TODAY.slice(8)):D,x=one?pace(RW,cur):null;
+  return `<header class="hero"><h1>הוצאות ${one?name(to):'בתקופה'}${nw?' עד היום':''}</h1><p class="big hot${R(A,TP)}" id="spent" data-v="${Math.round(A)}" data-plan="${Math.round(TP)}"><span class="m"><small>₪</small><span>${n(A)}</span></span></p>
+<p class="of">מתוך תכנון ${one?'חודשי':`ל-${to-from+1} חודשים`} של</p><p class="pill">${big(TP)}</p>
+<ul class="c3">${R(A,TP)?circ('up',`${m(A-TP)} מעל`,one?'התכנון החודשי':'התכנון','ov'):circ('up',nw?`נשארו ${m(TP-A)}`:`${m(TP-A)} פחות`,nw?'בתכנון החודשי':'מהתכנון')}${nw?circ('cal',`עברו ${td} ימים`,`מתוך ${D}`):circ('cal',ov===1?'סעיף אחד חרג':`${ov} סעיפים חרגו`,`מתוך ${RW.length}`,ov?'ov':'')}${R(va,vp)?circ('wal',`${m(va-vp)} חריגה`,'בתקציב המשתנה','ov'):circ('wal',nw?`נשארו ${m(vp-va)}`:`${m(vp-va)} פחות`,'בתקציב המשתנה')}</ul>
+${one?`<div class="deck" id="deck"><div class="card" id="card"><div class="t"><b>קצב ההוצאות</b>${CHIP}</div>${chartSvg(x.pc,x.ac,td,`הוצאות מצטברות ב${name(to)} מול התכנון, מה-1 עד ה-${td} בחודש`)}<div class="t s"><span>1 ב${name(to)}</span><span>${nw?'היום, ':''}${td} ב${name(to)}</span></div><p class="key"><i></i>בפועל <i class="p"></i>לפי התכנון${nw?`, עד היום ${m(x.p)}`:''}</p></div></div>`:''}</header>`},
+ pn(){const e=waiting('e').length,i=waiting('i').length;return e||i?`<section><div class="wait"><b>בתי עסק שממתינים לאישור</b><div class="two">${e?`<button type="button" class="q pri" data-pgo="e">${e} בהוצאות</button>`:''}${i?`<button type="button" class="q pri" data-pgo="i">${i} בהכנסות</button>`:''}</div></div></section>`:''},
+ rec:recs,
+ ld(){if(!planNow().cur)return'';const k=LDD.indexOf(LDK),L=AE.filter(t=>iso(t)===LDK).sort((a,b)=>b.amt-a.amt),y=new Date(TODAY+'T12:00:00Z');y.setUTCDate(y.getUTCDate()-1);const w=LDK===TODAY?'היום, ':LDK===y.toISOString().slice(0,10)?'אתמול, ':'';
+  return `<section>${secT(k?'הוצאות ביום אחד':'היום האחרון עם הוצאות')}${stepper('data-dy',`<span class="lbl">${w}${LDK.slice(8)}/${LDK.slice(5,7)}/${LDK.slice(0,4)}</span>`,k+1<LDD.length,k>0,'היום הקודם','היום הבא')}<p class="tot"><span>${L.length===1?'עסקה אחת':L.length+' עסקאות'}</span><b>${m(S(L,t=>t.amt))}</b></p><ul class="tx full">${L.map(t=>row(t,{nodate:1})).join('')}</ul></section>`},
+ up(){if(!planNow().cur)return'';const f=forecast();const it=e=>`<li><span>${esc(e.t)}<small>${e.pln?'':dm(e.d)+', '}${esc(e.s)}</small></span><b>${m(e.a,e.plus?'+':'')}</b></li>`;
+  return `<section>${secT('מה מגיע','תחזית לפי החיובים שחזרו בשלושת החודשים האחרונים, חשבונות דו-חודשיים ותשלומים מתוכננים. הסכומים משוערים.')}${f.map(g=>{const H=g.L.filter(e=>!e.reg),Q=g.L.filter(e=>e.reg),C=g.L.filter(e=>!e.free);return `<div class="h3"><h3>${g.l}</h3>${C.length?`<span><b>${m(S(C,e=>e.a))}</b> ב-${C.length} חיובים</span>`:''}</div>${H.length?`<ul class="ls">${H.map(it).join('')}</ul>`:''}${Q.length?`<details class="more" data-g="up${g.k}"><summary>${Q.length===1?'חיוב קבוע אחד':Q.length+' חיובים קבועים'}, ${m(S(Q,e=>e.a))}</summary><ul class="ls sm">${Q.map(it).join('')}</ul></details>`:H.length?'':'<p class="sub">לא צפויים חיובים מיוחדים.</p>'}`}).join('')}</section>`},
+ oo(){const I=inP(OO.i),E=inP(OO.e),A=[...E.map(t=>[t,'−']),...I.map(t=>[t,'+'])].sort((x,y)=>x[0].mi-y[0].mi||x[0].day-y[0].day),net=S(I,t=>t.amt)-S(E,t=>t.amt),ch=k=>[...new Set([...(k==='e'?AE:AI).map(t=>t.cat),...ONE[k]])].sort().map(c=>`<button type="button" class="q" data-one="${k}|${esc(c)}" aria-pressed="${ONE[k].has(c)}">${esc(c)}</button>`).join('');
+  return `<section>${secT('אירועים חד-פעמיים',INC?'כלולים כרגע בכל החישובים.':'לא נכללים בהוצאות, בהכנסות ובמאזן השוטף. בתכנון, הוצאות חד-פעמיות נספרות ב"בלתי צפוי".')}<label class="sw"><span>לכלול אותם בחישובים</span><input type="checkbox" role="switch" data-inc${INC?' checked':''}><i></i></label>
+${A.length?`<ul class="ls"><li><span>הוצאות</span><b>${m(S(E,t=>t.amt))}</b></li><li><span>הכנסות</span><b>${m(S(I,t=>t.amt))}</b></li><li><span>נטו</span><b class="${net<0?'ov':''}">${m(net,net<0?'−':'')}</b></li></ul><ul class="tx full">${(allO?A:A.slice(0,8)).map(([t,s])=>row(t,{sg:s})).join('')}</ul>${A.length>8?`<button type="button" class="q ed" data-oall>${allO?'הצג פחות':`הצג את כל ${A.length} התנועות`}</button>`:''}`:'<p class="sub">אין אירועים חד-פעמיים בתקופה שנבחרה.</p>'}
+<button type="button" class="q ed" data-oed aria-expanded="${EDO}">${EDO?'סגירת הבחירה':'בחירת קטגוריות חד-פעמיות'}</button>${EDO?`<p class="sub">לחיצה מוסיפה או מסירה קטגוריה. החישובים מתעדכנים מיד.</p><h3 class="mt">הוצאות</h3><div class="chs">${ch('e')}</div><h3 class="mt">הכנסות</h3><div class="chs">${ch('i')}</div>`:''}</section>`},
+ // expenses and income
+ sum(){const A=rows(tab,from,to),F=pick(A,sel),t=S(F,x=>x.amt),nm=to-from+1,e=tab==='e',h=e?'הוצאות':'הכנסות',pend=to>=NOW&&NOW>=0,end=pend?NOW-1:to,bal=end>=from?S(rows('i',from,end),x=>x.amt)-S(rows('e',from,end),x=>x.amt):null;
+  return `<div class="hero ex"><h1>${sel.size?`${h}, לפי הסינון`:h}</h1><p class="big">${big(t)}</p>${sel.size?`<p class="sub">רק ${[...sel].map(esc).join(', ')}</p>`:''}<ul class="ls">${sel.size?`<li><span>כל ה${h} בתקופה</span><b>${m(S(A,x=>x.amt))}</b></li>`:''}${nm>1?`<li><span>ממוצע לחודש</span><b>${m(t/nm)}</b></li>`:''}<li><span>תנועות<small>ממוצע ${m(t/(F.length||1))} לתנועה</small></span><b>${F.length.toLocaleString('en-US')}</b></li>${bal===null||sel.size?'':`<li><span>הכנסות פחות הוצאות${pend?`<small>${range(from,end)}</small>`:''}</span><b class="${bal<0?'ov':''}">${m(bal,Math.round(bal)<0?'−':'')}</b></li>`}</ul>${pend&&(!e||nm>1)?`<p class="sub">משכורות ${name(NOW)} נכנסות ב-1 ב${nextM(NOW)} ולכן עוד לא נספרו.</p>`:''}</div>`},
+ pd(){const L=waiting(tab);if(!L.length)return'';const cs=[...new Set((tab==='i'?AI:AE).map(t=>t.cat))].sort((a,b)=>a.localeCompare(b,'he'));return `<section>${secT(L.length===1?'בית עסק אחד לאישור':`${L.length} בתי עסק לאישור`,'אחרי האישור בית העסק יקוטלג כך תמיד, וגם ההיסטוריה שלו תתעדכן.')}<ul class="apl">${L.slice(0,30).map((k,i)=>`<li><b>${esc(k)}</b><p>${dt(k)}</p><div class="two"><select data-ps="${esc(k)}" aria-label="קטגוריה">${[...new Set([MM[k].c,...cs])].map(c=>`<option${c===(PS[k]||MM[k].c)?' selected':''}>${esc(c)}</option>`).join('')}</select><button type="button" class="q pri" data-apr="${i}">אישור</button></div></li>`).join('')}</ul></section>`},
+ cat(){Object.assign(CX,{tab,from,to,sel,all:cAll});return `<section class="ct">${strip(CX)}${cats(CX)}</section>`},
+ tbc(){const F=pick(rows(tab,from,to),sel).sort((a,b)=>b.mi-a.mi||b.day-a.day),X=T.filter(t=>t.k===tab&&t.x&&t.mi>=from&&t.mi<=to).sort((a,b)=>b.amt-a.amt);return `<section>${secT('תנועות',`לחיצה על תנועה משנה את הקטגוריה שלה.${sel.size?' הרשימה לפי הסינון.':''}`)}${sel.size?'<button type="button" class="q mt" data-clr>נקה סינון</button>':''}<ul class="tx full">${F.slice(0,shown).map(t=>row(t)).join('')||'<li>אין תנועות בתקופה הזאת.</li>'}</ul>${F.length>shown?`<button type="button" class="q ed" data-more>הצג עוד ${Math.min(20,F.length-shown)} מתוך ${(F.length-shown).toLocaleString('en-US')}</button>`:''}${X.length?`<details class="more" data-g="_x"><summary>אירועים חד-פעמיים שלא נספרו כאן: ${m(S(X,t=>t.amt))}</summary><ul class="tx full">${X.map(t=>row(t)).join('')}</ul></details>`:''}</section>`},
+ // plan
+ pl(){const x=planNow();if(!RW.length)return'<div class="hero ex"><h1>תכנון מול ביצוע</h1><p class="sub">עדיין לא הוגדר תכנון.</p></div>';const{A,TP,cur,V,F}=x,va=S(V,r=>r.a),vp=S(V,r=>r.p),left=vp-va,fa=S(F,r=>r.a),fp=S(F,r=>r.p),dl=cur?Math.max(1,dim(to)-(+TODAY.slice(8))+1):0,d=Math.round(A-TP),one=from===to;
+  return `<div class="hero ex"><h1>${one?'התכנון לחודש':`התכנון ל-${to-from+1} חודשים`}</h1><p class="big">${big(TP)}</p>
+<ul class="ls"><li><span>${cur?'ביצוע עד היום':'ביצוע'}<small>${Math.round(A/(TP||1)*100)}% מהתכנון, ${d>0?`${m(d)} מעל`:d<0?`${m(d)} מתחת`:'בדיוק לפי התכנון'}</small></span><b class="${R(A,TP)}">${m(A)}</b></li><li><span>${left<0?'חריגה בתקציב המשתנה':'נשאר בתקציב המשתנה'}<small>${m(va)} מתוך ${m(vp)}, נוצל ${Math.round(va/(vp||1)*100)}%${cur?` ועברו ${Math.round(PACE*100)}% מהחודש`:''}${cur&&left>0?`. בערך ${m(left/dl)} ליום ב-${dl} הימים שנשארו`:''}</small></span><b class="${left<0?'ov':''}">${m(left)}</b></li><li><span>הוצאות קבועות שירדו<small>מתוך ${m(fp)} מתוכננות</small></span><b class="${R(fa,fp)}">${m(fa)}</b></li></ul></div>`},
+ mon(){return RW.length?`<section>${strip({tab:'p',from,to,sel:new Set()})}</section>`:''},
+ cv(){if(from!==to||!RW.length)return'';const{cur,V,F}=planNow(),L=BPM==='v'?V:BPM==='f'?F:[...F,...V],{pc,ac,td,a,p}=pace(L,cur),d=Math.round(a-p);
+  return `<section class="cs2"><div class="card flat"><div class="t"><b>קצב ההוצאות</b></div>${chartSvg(pc,ac,td,'הוצאות מצטברות מול התכנון')}<div class="t s"><span>1 ב${name(to)}</span><span>${cur?'היום, ':''}${td} ב${name(to)}</span></div><p class="key"><i></i>בפועל <i class="p"></i>לפי התכנון</p></div><div class="seg s3" role="group" aria-label="איזה חלק מהתקציב">${[['all','הכול'],['v','משתנה'],['f','קבוע']].map(([k,l])=>`<button type="button" data-bm="${k}" aria-pressed="${BPM===k}">${l}</button>`).join('')}</div>
+<p class="tot"><span>${cur?'עד היום':'בסוף החודש'}<small>לפי התכנון ${m(p)}, מתוך ${m(S(L,r=>r.p))} לחודש</small></span><b class="${d>0?'ov':''}">${m(a)}</b></p><p class="gapl${d>0?' ov':''}">${d>0?`${m(d)} מעל הקצב המתוכנן`:`${m(d)} מתחת לקצב המתוכנן`}</p>${BPM!=='v'?'<p class="sub">קו התכנון של ההוצאות הקבועות בנוי לפי הימים שבהם הן ירדו בחודש הקודם. המשתנות מתוכננות בקצב אחיד.</p>':''}</section>`},
+ bp(){if(!RW.length)return'';const X=planNow(),{V,F,ov,un}=X,E=inP(bpE()),canEd=X.cur&&from===to;
+  const sec=(h,L)=>{const a=S(L,r=>r.a),p=S(L,r=>r.p);return L.length?`<div class="h3"><h3>${h}</h3><span><b class="${R(a,p)}">${m(a)}</b> מתוך ${m(p)}</span></div>${L.slice().sort((x,y)=>y.d-x.d).map(r=>gRow(r,RW.indexOf(r),X,E)).join('')}`:''};
+  return `<section>${secT(overT(ov,RW.length),canEd?'האחוז הוא כמה נוצל מהתכנון, והקו על הפס הוא הקצב עד היום. לחיצה על סעיף פותחת את התנועות ואת עריכת התכנון. שינוי חל מהחודש הזה והלאה.':'האחוז הוא כמה נוצל מהתכנון המקורי של התקופה. אפשר לשנות תכנון רק בחודש הנוכחי.')}${sec('הוצאות משתנות',V)}${sec('הוצאות קבועות',F)}${un?gRow({g:'לא תוכנן',a:un,p:0,d:un,avg:un/(to-from+1),pl:0,cs:UP.map(x=>x[0])},-1,X,E):''}</section>`},
+ ip(){const cs=iplCats();if(!cs.length||!RW.length)return'';const{A,TP,cur}=planNow(),M=Array.from({length:to-from+1},(_,j)=>from+j),nm=M.length,pend=cur&&nm===1,L=cs.map(c=>({c,p:S(M,i=>iplBase(c,i)),a:S(M,i=>iplBy(c,i))})),ip=S(L,x=>x.p),ia=S(L,x=>x.a),np=ip-TP,na=ia-A,
+   gap=(v,t)=>`<p class="gap${v<0?' ov':''}"><span>${v<0?'גירעון':'עודף'} ${t}</span><b>${m(v)}</b></p>`;
+  return `<section class="dark"><h2>הכנסות מול הוצאות</h2><ul class="ls">${L.map(x=>`<li><span>${esc(x.c)}<small>${pend?`תכנון, ייכנס ב-1 ב${nextM(to)}`:`תכנון ${m(x.p)}${x.p?`, ${x.a>=x.p?'מעל':'מתחת'} ב-${m(x.a-x.p)}`:''}`}</small></span><b>${m(pend?x.p:x.a)}</b></li>`).join('')}<li><span>סך כל ההכנסות${pend?'':`<small>תכנון ${m(ip)}</small>`}</span><b>${m(pend?ip:ia)}</b></li><li><span>סך כל ההוצאות<small>${pend?`מתוכננות. עד היום ${m(A)}`:`תכנון ${m(TP)}${cur?', הסכום עד היום':''}`}</small></span><b>${m(pend?TP:A)}</b></li></ul>${gap(np,'מתוכנן')}${pend?'<p class="sub">הסכום בפועל יחושב כשהמשכורות ייכנסו.</p>':gap(na,'בפועל')}<details class="more" data-g="_ip"><summary>איך זה מחושב</summary><p class="sub">ההכנסה המתוכננת נלמדת מארבעת החודשים שלפני כל חודש, לפי המשכורת בחודש רגיל. חודשים עם בונוס לא משפיעים. החזרים, קצבאות והכנסה נוספת לא נכללים. משכורת שנכנסת עד ה-10 נספרת לחודש הקודם.${cur&&nm>1?' המשכורת של החודש הנוכחי עוד לא נכנסה, ולכן היא חסרה בסכום בפועל.':''}</p></details></section>`},
+ // to check
+ rv(){const op=RV.filter(x=>x.status!=='done'),dn=RV.filter(x=>x.status==='done'),y=TODAY.slice(0,4);
+  const it=x=>{const Q=String(x.q||'').toLowerCase(),L=x.q?AE.filter(t=>String(t.d).toLowerCase().includes(Q)).sort((a,b)=>iso(b)<iso(a)?-1:1):[],Y=L.filter(t=>MK[t.mi].slice(0,4)===y);
+   return `<li><b>${esc(x.title)}</b>${x.created?`<small>נוסף ${esc(x.created.slice(8,10)+'/'+x.created.slice(5,7)+'/'+x.created.slice(0,4))}</small>`:''}<p>${esc(x.body||'')}</p>${L.length?`<details class="more" data-g="rv${esc(x.id)}"><summary>${L.length===1?'חיוב אחד':L.length+' חיובים'}, השנה ${m(S(Y,t=>t.amt))}</summary><ul class="tx full">${L.slice(0,24).map(t=>row(t)).join('')}</ul></details>`:''}<button type="button" class="q${x.status==='done'?'':' pri'}" data-rok="${esc(x.id)}">${x.status==='done'?'החזרה לבדיקה':'סימון כנבדק'}</button></li>`};
+  return `<div class="hero ex"><h1>לבדיקה</h1><p class="big">${op.length}</p><p class="sub">${RV.length?(op.length?`פתוחות מתוך ${RV.length}`:`כל ${RV.length} המשימות נבדקו`):'אין עדיין משימות לבדיקה.'}</p></div>${RV.length?`<section class="rvs">${op.length?`<ul class="apl">${op.map(it).join('')}</ul>`:''}${dn.length?`<details class="more" data-g="_done"${op.length?'':' open'}><summary>${dn.length===1?'משימה אחת נבדקה':dn.length+' משימות נבדקו'}</summary><ul class="apl off">${dn.map(it).join('')}</ul></details>`:''}</section>`:''}`},
+};
+// Spending day by day against the plan, for the month at the end of the period.
+function pace(L,cur){const D=dim(to),td=cur?Math.min(D,+TODAY.slice(8)):D,pc=planCurve(L,to,D),by=Array(D+1).fill(0),E=bpE().filter(t=>t.mi===to);L.forEach(r=>{const s=new Set(r.cs);E.forEach(t=>{if(s.has(t.cat))by[Math.max(1,Math.min(D,t.day))]+=t.amt})});let c=0;const ac=pc.map((_,i)=>{c+=by[i+1];return i+1<=td?c:null});return{pc,ac,td,a:ac[td-1],p:pc[td-1]}}
+function planNow(){const V=RW.filter(r=>!r.fx),F=RW.filter(r=>r.fx),un=RW.some(r=>r.g==='בלתי צפוי')?0:S(UP,x=>x[1]);return{V,F,un,A:S(RW,r=>r.a)+un,TP:S(RW,r=>r.p),ov:RW.filter(r=>Math.round(r.d)>0).length,cur:MK[to]===TODAY.slice(0,7)}}
+const VIEW={o:['hero','pn','bp','rec','ld','up','oo'],e:['sum','pd','rec','cat','tbc'],i:['sum','pd','rec','cat','tbc'],b:['pl','mon','cv','bp','ip'],r:['rv']};
+
+// Draws the open tab. A part whose markup did not change is left alone, so open rows, typed values and focus survive live updates.
+let shownOnce=false;
+function put(box,h){if(box._h===h)return false;const open=[...box.querySelectorAll('details')].map(x=>[x.dataset.g,x.open]),a=document.activeElement,fk=a&&box.contains(a)?['data-pv','data-ecat','data-red','data-mt','data-st','data-rng','data-dy','data-one','data-cat','data-bm','data-inc','data-qq'].map(k=>a.hasAttribute(k)?`[${k}="${CSS.escape(a.getAttribute(k))}"]`:'').find(Boolean):'';
+ box.innerHTML=h;box._h=h;box.querySelectorAll('details').forEach(x=>{const o=open.find(y=>y[0]===x.dataset.g);if(o)x.open=o[1]||x.open});if(fk){const f=box.querySelector(fk);f&&f.focus({preventScroll:true})}return true}
+function paint(){const t=tab==='q'?'r':tab,key=t+from+'-'+to,L=VIEW[t]||VIEW.o;edT={};
+ put(byId('ctl'),ctlHtml());
+ if([...body2.children].map(x=>x.dataset.s).join()!==L.join())body2.innerHTML=L.map(k=>`<div data-s="${k}"></div>`).join('');
+ const H=L.map(k=>S_[k]()),nw=key!==drawnM;drawnM=key;let hero=false;[...body2.children].forEach((b,i)=>{if(put(b,H[i])&&L[i]==='hero')hero=true});
+ if(hero){tilt();if(!shownOnce){shownOnce=true;countUp()}}
+ if(nw){body2.classList.remove('calm','go');void body2.offsetWidth;body2.classList.add('go');body2.querySelector('.pie')?.classList.add('new')}else body2.classList.add('calm');
+ syncUi()}
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches};
+function syncUi(){byId('rst').hidden=!changed;const d=isDark();byId('thm').innerHTML=d?'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>':'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>';byId('thm').setAttribute('aria-label',d?'מעבר לרקע בהיר':'מעבר לרקע כהה')}
+const act=f=>{f();compute();paint()};
+const edit=f=>{changed=true;f();build();paint()};
+const setTab=t=>act(()=>{tab=t;sel.clear();shown=15;ed=plE=null;allO=cAll=rng=false});
+const seek=id=>{const e=body2.querySelector(`[data-s="${id}"]`);if(e&&e.firstChild)e.scrollIntoView({block:'start'})};
+let tt=0;const toast=x=>{const e=byId('tst');e.textContent=x;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,5000)};
+
+mg.addEventListener('click',e=>{const b=e.target.closest('button,g[data-sl]');if(!b||b.disabled)return;const d=b.dataset;
+ if(d.mt){if(d.mt!==tab){setTab(d.mt);scrollTo(0,0)}}
+ else if(d.st){const nm=(to-from+1)*d.st;act(()=>{from+=nm;to+=nm;shown=15;ed=plE=null})}
+ else if('rng'in d){rng=!rng;paint()}
+ else if(d.qq)act(()=>{[from,to]=quick()[d.qq];shown=15;ed=plE=null});
+ else if(d.red!==undefined){const t=edT[d.red];ed=ed&&ed.id===d.red?null:{id:d.red,cat:t.cat,all:false};paint()}
+ else if('esave'in d){const t=edT[ed.id],x=ed;ed=null;if(x.cat===t.cat&&!x.all)paint();else edit(()=>{if(x.all){MM[t.m]={c:x.cat,ok:true};delete TXC[t.id]}else TXC[t.id]=x.cat})}
+ else if('ecancel'in d){ed=null;paint()}
+ else if(d.pgo){setTab(d.pgo);setTimeout(()=>seek('pd'),60)}
+ else if(d.trend){const c=d.trend;act(()=>{tab='e';sel.clear();sel.add(c);shown=15;ed=null});scrollTo(0,0)}
+ else if(d.dy){LDK=LDD[LDD.indexOf(LDK)-d.dy]||LDK;ed=null;paint()}
+ else if('oall'in d){allO=!allO;paint()}
+ else if('oed'in d){EDO=!EDO;paint()}
+ else if(d.one)edit(()=>{const k=d.one[0],c=d.one.slice(2);ONE[k].has(c)?ONE[k].delete(c):ONE[k].add(c)});
+ else if(d.apr!==undefined){const k=waiting(tab)[+d.apr];if(k)edit(()=>MM[k]={c:PS[k]||MM[k].c,ok:true})}
+ else if(d.mi!==undefined)act(()=>{from=to=+d.mi;shown=15;ed=null});
+ else if(d.cat!==undefined)act(()=>{const c=d.cat;sel.has(c)?sel.delete(c):sel.add(c);shown=15});
+ else if(d.sl!==undefined)act(()=>{tapSlice(CX,d.sl);shown=15});
+ else if('clr'in d)act(()=>{sel.clear();shown=15});
+ else if('all'in d){cAll=!cAll;paint()}
+ else if('more'in d)act(()=>shown+=20);
+ else if(d.bm){BPM=d.bm;paint()}
+ else if(d.pedit!==undefined){plE={g:RW[+d.pedit].g,v:String(RW[+d.pedit].pl)};paint();const i=body2.querySelector('[data-pv]');i&&(i.focus({preventScroll:true}),i.select())}
+ else if('pcancel'in d){plE=null;paint()}
+ else if(d.psave!==undefined)savePlan(+d.psave);
+ else if(d.pfx)edit(()=>BG[d.pfx].fixed=!BG[d.pfx].fixed);
+ else if(d.rok)edit(()=>{const x=RV.find(x=>x.id===d.rok);x.status=x.status==='done'?'open':'done'});
+ else if('rst'in d){ed=plE=null;PS={};reset();paint()}});
+function savePlan(i){if(plE.v===''||!(+plE.v>=0)){toast('צריך להזין סכום.');return}const g=RW[i].g,v=+plE.v;plE=null;edit(()=>BG[g].plans[MK[NOW]]=v)}
+mg.addEventListener('change',e=>{const t=e.target,d=t.dataset;
+ if('from'in d)act(()=>{from=+t.value;if(to<from)to=from;shown=15;ed=plE=null});
+ else if('to'in d)act(()=>{to=+t.value;if(from>to)from=to;shown=15;ed=plE=null});
+ else if('ecat'in d)ed.cat=t.value;else if('eall'in d)ed.all=t.checked;
+ else if(d.ps!==undefined)PS[d.ps]=t.value;
+ else if('inc'in d)edit(()=>INC=t.checked)});
+mg.addEventListener('input',e=>{if('pv'in e.target.dataset)plE.v=e.target.value});
+mg.addEventListener('keydown',e=>{if(!('pv'in e.target.dataset))return;if(e.key==='Enter')savePlan(RW.findIndex(r=>r.g===plE.g));else if(e.key==='Escape'){plE=null;paint()}});
+byId('thm').onclick=()=>{document.documentElement.dataset.theme=isDark()?'light':'dark';syncUi()};
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',syncUi);new MutationObserver(syncUi).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+// The tabs and the period stay within reach: they slide away while reading down and return on the way up.
+{let y0=0;const c=byId('ctl');addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-y0)<8)return;c.classList.toggle('away',y>y0&&y>c.offsetTop+160&&!rng);y0=y},{passive:true})}
+reset();paint();
+}
+</script>
+</body>
+</html>
